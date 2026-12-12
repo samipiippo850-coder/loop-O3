@@ -1,0 +1,48 @@
+{
+  "pairs": [
+    {
+      "seed": 42,
+      "baseline_center_gain": 0.253402150580909,
+      "baseline_cal_gain": 0.04604192219345293,
+      "shared_raw_gain_vs_baseline": 0.0602559804028715,
+      "shared_center_gain_vs_baseline": 0.006290293575590411,
+      "shared_final_gain_vs_baseline": 0.00016727875740762954,
+      "independent_final_gain_vs_shared": 0.0026240277301390336
+    },
+    {
+      "seed": 43,
+      "baseline_center_gain": 0.274679469983651,
+      "baseline_cal_gain": 0.00910778381608246,
+      "shared_raw_gain_vs_baseline": 0.011127964581026717,
+      "shared_center_gain_vs_baseline": 0.014785467182713674,
+      "shared_final_gain_vs_baseline": 0.004631045417575308,
+      "independent_final_gain_vs_shared": 0.006615542065434354
+    },
+    {
+      "seed": 44,
+      "baseline_center_gain": 0.14004204624513328,
+      "baseline_cal_gain": 0.007355061530091689,
+      "shared_raw_gain_vs_baseline": -0.08594795546291323,
+      "shared_center_gain_vs_baseline": 0.051702972375156975,
+      "shared_final_gain_vs_baseline": 0.08325691081525122,
+      "independent_final_gain_vs_shared": 0.0015729640024897407
+    },
+    {
+      "seed": 45,
+      "baseline_center_gain": 0.19294657398858028,
+      "baseline_cal_gain": 0.05814468459082711,
+      "shared_raw_gain_vs_baseline": -0.023293901342485768,
+      "shared_center_gain_vs_baseline": 0.009478559632144723,
+      "shared_final_gain_vs_baseline": 0.002575405770349093,
+      "independent_final_gain_vs_shared": 0.0026108378884899253
+    }
+  ],
+  "mean": {
+    "baseline_center_gain": 0.2152675601995684,
+    "baseline_cal_gain": 0.03016236303261355,
+    "shared_raw_gain_vs_baseline": -0.009464477955375195,
+    "shared_center_gain_vs_baseline": 0.020564323191401446,
+    "shared_final_gain_vs_baseline": 0.022657660190145812,
+    "independent_final_gain_vs_shared": 0.0033558429216382635
+  }
+}

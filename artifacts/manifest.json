@@ -1,0 +1,42 @@
+[
+  {
+    "path": "runs/tft_width56_shared/width56/checkpoints/teacher-best.ckpt",
+    "bytes": 4140292,
+    "sha256": "3e9baa68d4c4bfdca550051ca4c466392af75a4d8bf44512b0c3555290e96828"
+  },
+  {
+    "path": "runs/tft_width56_shared/width56/dataset.pkl",
+    "bytes": 28196697,
+    "sha256": "cd8671ebcaef90f9101491167a5429096d60b18ae05b13d8ecc914004dcc5d5d"
+  },
+  {
+    "path": "runs/generator_loop_ablation42/baseline/denoiser.pt",
+    "bytes": 256097,
+    "sha256": "45d83129a00105b3a8e82ab4fb571b9a7bcb27d2c9b955a5d955bc52921e7ca1"
+  },
+  {
+    "path": "runs/generator_loop_ablation42/baseline/pipeline_metadata.pt",
+    "bytes": 257887,
+    "sha256": "9be71a77741172bc3d9a079012e1ce1ffcdb17bf12b99595a7b57c1f1bfd5165"
+  },
+  {
+    "path": "runs/generator_loop_ablation42/shared_loop2/denoiser.pt",
+    "bytes": 256033,
+    "sha256": "ad102e930cae458234e4a08257bf8d948e4c15ae20b5add4bf1bc5b7a8653d88"
+  },
+  {
+    "path": "runs/generator_loop_ablation42/shared_loop2/pipeline_metadata.pt",
+    "bytes": 257823,
+    "sha256": "a3ea977c9c508e85112b1c05b5bef8a7a89e391fb2af8e53f8bbce5261b611f4"
+  },
+  {
+    "path": "runs/generator_loop_ablation42/independent2/denoiser.pt",
+    "bytes": 322651,
+    "sha256": "aa18e4f35658287bdec1c56d854ff90d7bee2ea8077d6e25d0acc84b23bdefa9"
+  },
+  {
+    "path": "runs/generator_loop_ablation42/independent2/pipeline_metadata.pt",
+    "bytes": 324460,
+    "sha256": "8f9d0bf81c2fcb394424c4266761207cc9fd35932197b61b72b8e3886cf9f143"
+  }
+]

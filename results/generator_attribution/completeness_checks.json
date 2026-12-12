@@ -1,0 +1,103 @@
+{
+  "runs": [
+    {
+      "seed": 42,
+      "arm": "baseline",
+      "cap": true,
+      "parameters": 63238
+    },
+    {
+      "seed": 42,
+      "arm": "single_residual",
+      "cap": true,
+      "parameters": 63238
+    },
+    {
+      "seed": 42,
+      "arm": "shared_loop2",
+      "cap": true,
+      "parameters": 63238
+    },
+    {
+      "seed": 42,
+      "arm": "independent2",
+      "cap": true,
+      "parameters": 79750
+    },
+    {
+      "seed": 43,
+      "arm": "baseline",
+      "cap": false,
+      "parameters": 63238
+    },
+    {
+      "seed": 43,
+      "arm": "single_residual",
+      "cap": true,
+      "parameters": 63238
+    },
+    {
+      "seed": 43,
+      "arm": "shared_loop2",
+      "cap": false,
+      "parameters": 63238
+    },
+    {
+      "seed": 43,
+      "arm": "independent2",
+      "cap": false,
+      "parameters": 79750
+    },
+    {
+      "seed": 44,
+      "arm": "baseline",
+      "cap": false,
+      "parameters": 63238
+    },
+    {
+      "seed": 44,
+      "arm": "single_residual",
+      "cap": false,
+      "parameters": 63238
+    },
+    {
+      "seed": 44,
+      "arm": "shared_loop2",
+      "cap": true,
+      "parameters": 63238
+    },
+    {
+      "seed": 44,
+      "arm": "independent2",
+      "cap": true,
+      "parameters": 79750
+    },
+    {
+      "seed": 45,
+      "arm": "baseline",
+      "cap": false,
+      "parameters": 63238
+    },
+    {
+      "seed": 45,
+      "arm": "single_residual",
+      "cap": true,
+      "parameters": 63238
+    },
+    {
+      "seed": 45,
+      "arm": "shared_loop2",
+      "cap": false,
+      "parameters": 63238
+    },
+    {
+      "seed": 45,
+      "arm": "independent2",
+      "cap": false,
+      "parameters": 79750
+    }
+  ],
+  "samples_finite_nonnegative_and_truth_aligned": true,
+  "completed_factorial_cells": 64,
+  "note": "4 architectures x4 seeds x center on/off x calibration on/off; raw-calibration-only stored in separate json; no formal causal or significance claim"
+}

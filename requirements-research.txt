@@ -1,0 +1,9 @@
+# Captured experimental environment; install compatible PyTorch separately.
+# Versions are observed, not a claim of compatibility on every platform.
+numpy==2.3.2
+pandas==3.0.6
+scikit-learn==1.9.1
+pytorch-forecasting==1.8.0
+lightning==2.6.6
+torchmetrics==1.9.0
+scipy==1.18.1

@@ -1,0 +1,3391 @@
+{
+  "protocol": "fixed TFT and data; generator seeds42/43/44/45; same129 ensemble (128 samples plus their median) for all arms and variants; each run calibrates validation first603; val report latter604 only; no test fitting; no inference-speed testing yet; historical exploratory",
+  "runs": [
+    {
+      "seed": 42,
+      "arm": "baseline",
+      "parameters": 63238,
+      "epochs_steps": 12000,
+      "reached_cap": true,
+      "lower_factor": 1.257689645659192,
+      "upper_factor": 1.3481727920945556,
+      "evaluation": {
+        "val": {
+          "raw": {
+            "MAE": 11.37559517856202,
+            "RMSE": 17.458754844297605,
+            "CRPS": 8.246453554363821,
+            "coverage90": 0.8490618101545254,
+            "width90": 36.595229524755574,
+            "sample_std": 11.581459248741165,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 71.13815522467591,
+            "energy_score": 23.12808710366572,
+            "variogram": 2.623999136571062,
+            "peak_MAE": 13.007905221143305,
+            "increment_MAE": 6.389271158256278,
+            "peak_hour_accuracy": 0.4718543046357616,
+            "total_variation": 39.714892040270115,
+            "mean_absolute_median_shift": 3.7180053848098904
+          },
+          "centered": {
+            "MAE": 11.208432871581078,
+            "RMSE": 17.569758688912568,
+            "CRPS": 8.223199867043185,
+            "coverage90": 0.8289183222958058,
+            "width90": 35.42271461785662,
+            "sample_std": 11.324146809462976,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 72.91999171939545,
+            "energy_score": 22.994667284680844,
+            "variogram": 2.4979612551543973,
+            "peak_MAE": 12.587658353297916,
+            "increment_MAE": 5.568980880288889,
+            "peak_hour_accuracy": 0.47516556291390727,
+            "total_variation": 36.395151170332184,
+            "mean_absolute_median_shift": 0.0
+          },
+          "asymmetric": {
+            "MAE": 11.208432871581078,
+            "RMSE": 17.569758688912568,
+            "CRPS": 8.146073858767835,
+            "coverage90": 0.9039735099337748,
+            "width90": 45.70514750244271,
+            "sample_std": 14.71824904663196,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 66.33851074293841,
+            "energy_score": 22.7498954340282,
+            "variogram": 2.6535705258495783,
+            "peak_MAE": 12.791431752329794,
+            "increment_MAE": 5.568980880288889,
+            "peak_hour_accuracy": 0.47516556291390727,
+            "total_variation": 43.070647017625056,
+            "mean_absolute_median_shift": 0.0
+          }
+        },
+        "test": {
+          "raw": {
+            "MAE": 15.482898931361357,
+            "RMSE": 23.301675476551413,
+            "CRPS": 11.191005885708416,
+            "coverage90": 0.8421791631564167,
+            "width90": 50.29563128544486,
+            "sample_std": 15.742646388082791,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 94.65859600234253,
+            "energy_score": 31.698876284987914,
+            "variogram": 3.363257805515841,
+            "peak_MAE": 17.011223793833217,
+            "increment_MAE": 9.215251419819396,
+            "peak_hour_accuracy": 0.5012636899747261,
+            "total_variation": 55.79120824647838,
+            "mean_absolute_median_shift": 4.417745415930503
+          },
+          "centered": {
+            "MAE": 14.9569760749864,
+            "RMSE": 22.925008725627315,
+            "CRPS": 10.937603735127507,
+            "coverage90": 0.8341757933164842,
+            "width90": 49.335358819470834,
+            "sample_std": 15.53432771272405,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 94.9032763794687,
+            "energy_score": 30.904638811137968,
+            "variogram": 3.178830550616532,
+            "peak_MAE": 16.248604002593066,
+            "increment_MAE": 8.239965870277839,
+            "peak_hour_accuracy": 0.5324347093513058,
+            "total_variation": 53.30992656731317,
+            "mean_absolute_median_shift": 0.0
+          },
+          "asymmetric": {
+            "MAE": 14.9569760749864,
+            "RMSE": 22.925008725627315,
+            "CRPS": 10.891561812934054,
+            "coverage90": 0.9055040718899185,
+            "width90": 63.88242830775704,
+            "sample_std": 20.20867132901423,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 88.61154445840856,
+            "energy_score": 30.772258449318755,
+            "variogram": 3.298687132169495,
+            "peak_MAE": 16.485602016684375,
+            "increment_MAE": 8.239965870277839,
+            "peak_hour_accuracy": 0.5324347093513058,
+            "total_variation": 61.76236477629936,
+            "mean_absolute_median_shift": 0.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 42,
+      "arm": "single_residual",
+      "parameters": 63238,
+      "epochs_steps": 12000,
+      "reached_cap": true,
+      "lower_factor": 1.1869260910840573,
+      "upper_factor": 1.3350967180714512,
+      "evaluation": {
+        "val": {
+          "raw": {
+            "MAE": 11.31929915998682,
+            "RMSE": 17.419410010084658,
+            "CRPS": 8.214991016625579,
+            "coverage90": 0.8545805739514348,
+            "width90": 37.220126698980266,
+            "sample_std": 11.794351102154351,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 70.33316877461954,
+            "energy_score": 23.026949472406134,
+            "variogram": 2.601985457624337,
+            "peak_MAE": 12.758525835757224,
+            "increment_MAE": 6.359175026811512,
+            "peak_hour_accuracy": 0.4552980132450331,
+            "total_variation": 41.803471626433215,
+            "mean_absolute_median_shift": 3.7260064155677495
+          },
+          "centered": {
+            "MAE": 11.208432871581078,
+            "RMSE": 17.569758688912568,
+            "CRPS": 8.219828341609162,
+            "coverage90": 0.8341611479028698,
+            "width90": 36.08729431687075,
+            "sample_std": 11.541966541885229,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 72.63057768729087,
+            "energy_score": 22.96682085032561,
+            "variogram": 2.505971571719665,
+            "peak_MAE": 12.567484644469836,
+            "increment_MAE": 5.568980880288889,
+            "peak_hour_accuracy": 0.47516556291390727,
+            "total_variation": 38.005634296442004,
+            "mean_absolute_median_shift": 0.0
+          },
+          "asymmetric": {
+            "MAE": 11.208432871581078,
+            "RMSE": 17.569758688912568,
+            "CRPS": 8.143101991998135,
+            "coverage90": 0.8987306843267108,
+            "width90": 45.521123014160864,
+            "sample_std": 14.665653452586088,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 66.53976794133855,
+            "energy_score": 22.737654293720226,
+            "variogram": 2.6702383649952264,
+            "peak_MAE": 12.846867109508388,
+            "increment_MAE": 5.568980880288889,
+            "peak_hour_accuracy": 0.47516556291390727,
+            "total_variation": 44.554046363400516,
+            "mean_absolute_median_shift": 0.0
+          }
+        },
+        "test": {
+          "raw": {
+            "MAE": 15.448617075240133,
+            "RMSE": 23.16641266392711,
+            "CRPS": 11.128791581460774,
+            "coverage90": 0.8503229429935412,
+            "width90": 51.5315754185296,
+            "sample_std": 16.140042648112335,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 93.5904615686637,
+            "energy_score": 31.518398410725727,
+            "variogram": 3.3726199627026525,
+            "peak_MAE": 16.699161556054285,
+            "increment_MAE": 9.400972070830553,
+            "peak_hour_accuracy": 0.510530749789385,
+            "total_variation": 58.785832086345636,
+            "mean_absolute_median_shift": 4.687425741023543
+          },
+          "centered": {
+            "MAE": 14.9569760749864,
+            "RMSE": 22.925008725627315,
+            "CRPS": 10.930938822088592,
+            "coverage90": 0.8416175231676495,
+            "width90": 50.50634413110554,
+            "sample_std": 15.912869716088563,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 94.26500844906815,
+            "energy_score": 30.87424717095955,
+            "variogram": 3.183126933551623,
+            "peak_MAE": 16.269177648131347,
+            "increment_MAE": 8.239965870277839,
+            "peak_hour_accuracy": 0.5324347093513058,
+            "total_variation": 54.70864727351364,
+            "mean_absolute_median_shift": 0.0
+          },
+          "asymmetric": {
+            "MAE": 14.9569760749864,
+            "RMSE": 22.925008725627315,
+            "CRPS": 10.897813658615599,
+            "coverage90": 0.9022746419545071,
+            "width90": 63.694754350235506,
+            "sample_std": 20.168987239917954,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 88.79747985585269,
+            "energy_score": 30.786150912818428,
+            "variogram": 3.3082300220962035,
+            "peak_MAE": 16.573459914134794,
+            "increment_MAE": 8.239965870277839,
+            "peak_hour_accuracy": 0.5324347093513058,
+            "total_variation": 62.759180747279,
+            "mean_absolute_median_shift": 0.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 42,
+      "arm": "shared_loop2",
+      "parameters": 63238,
+      "epochs_steps": 12000,
+      "reached_cap": true,
+      "lower_factor": 1.1732314370868333,
+      "upper_factor": 1.3261072355470553,
+      "evaluation": {
+        "val": {
+          "raw": {
+            "MAE": 11.285457873186528,
+            "RMSE": 17.398171946923412,
+            "CRPS": 8.190947785152463,
+            "coverage90": 0.847682119205298,
+            "width90": 36.78405385796334,
+            "sample_std": 11.641624074196796,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 70.40932446989267,
+            "energy_score": 22.968277439609636,
+            "variogram": 2.551844035478384,
+            "peak_MAE": 12.581114694772177,
+            "increment_MAE": 6.368929430348984,
+            "peak_hour_accuracy": 0.4503311258278146,
+            "total_variation": 39.64564828563259,
+            "mean_absolute_median_shift": 3.6655348731250097
+          },
+          "centered": {
+            "MAE": 11.208432871581078,
+            "RMSE": 17.569758688912568,
+            "CRPS": 8.222252563195697,
+            "coverage90": 0.8261589403973509,
+            "width90": 35.73150207482064,
+            "sample_std": 11.41075690116146,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 72.94029037290753,
+            "energy_score": 22.97848226979005,
+            "variogram": 2.463573032973664,
+            "peak_MAE": 12.502316032715191,
+            "increment_MAE": 5.568980880288889,
+            "peak_hour_accuracy": 0.47516556291390727,
+            "total_variation": 35.75172478927223,
+            "mean_absolute_median_shift": 0.0
+          },
+          "asymmetric": {
+            "MAE": 11.208432871581078,
+            "RMSE": 17.569758688912568,
+            "CRPS": 8.134321000802288,
+            "coverage90": 0.8912803532008831,
+            "width90": 44.755285004972045,
+            "sample_std": 14.397611378022075,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 66.71191760674596,
+            "energy_score": 22.710727923177373,
+            "variogram": 2.589374467560148,
+            "peak_MAE": 12.626601094838222,
+            "increment_MAE": 5.568980880288889,
+            "peak_hour_accuracy": 0.47516556291390727,
+            "total_variation": 41.382567631417864,
+            "mean_absolute_median_shift": 0.0
+          }
+        },
+        "test": {
+          "raw": {
+            "MAE": 15.447512412667107,
+            "RMSE": 23.171089185768864,
+            "CRPS": 11.130749905305544,
+            "coverage90": 0.8472339230553215,
+            "width90": 51.43723781958486,
+            "sample_std": 16.095659647543634,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 93.63890148629905,
+            "energy_score": 31.524900512055495,
+            "variogram": 3.347379814817924,
+            "peak_MAE": 16.577418859203824,
+            "increment_MAE": 9.426405933351203,
+            "peak_hour_accuracy": 0.5071609098567817,
+            "total_variation": 57.62934742080503,
+            "mean_absolute_median_shift": 4.607720581183304
+          },
+          "centered": {
+            "MAE": 14.9569760749864,
+            "RMSE": 22.925008725627315,
+            "CRPS": 10.931313441551916,
+            "coverage90": 0.8383880932322382,
+            "width90": 50.451647458461224,
+            "sample_std": 15.881348525172042,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 94.30967076719136,
+            "energy_score": 30.885448963837167,
+            "variogram": 3.16635236993842,
+            "peak_MAE": 16.243054310012084,
+            "increment_MAE": 8.239965870277839,
+            "peak_hour_accuracy": 0.5324347093513058,
+            "total_variation": 53.633867368848854,
+            "mean_absolute_median_shift": 0.0
+          },
+          "asymmetric": {
+            "MAE": 14.9569760749864,
+            "RMSE": 22.925008725627315,
+            "CRPS": 10.891394534176646,
+            "coverage90": 0.9004493119910137,
+            "width90": 63.11270317745566,
+            "sample_std": 19.968890358872443,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 88.75657606285695,
+            "energy_score": 30.77580387341851,
+            "variogram": 3.2708747603079886,
+            "peak_MAE": 16.477332974847293,
+            "increment_MAE": 8.239965870277839,
+            "peak_hour_accuracy": 0.5324347093513058,
+            "total_variation": 61.07198265931434,
+            "mean_absolute_median_shift": 0.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 42,
+      "arm": "independent2",
+      "parameters": 79750,
+      "epochs_steps": 12000,
+      "reached_cap": true,
+      "lower_factor": 1.1735332786749575,
+      "upper_factor": 1.3191013108352483,
+      "evaluation": {
+        "val": {
+          "raw": {
+            "MAE": 11.269103304966134,
+            "RMSE": 17.39131390085107,
+            "CRPS": 8.183652776077174,
+            "coverage90": 0.8451986754966887,
+            "width90": 36.716546904119696,
+            "sample_std": 11.617204361653437,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 70.45284158736139,
+            "energy_score": 22.954243580344894,
+            "variogram": 2.5437907763400145,
+            "peak_MAE": 12.559234567035903,
+            "increment_MAE": 6.352233640721302,
+            "peak_hour_accuracy": 0.4586092715231788,
+            "total_variation": 39.276733509195225,
+            "mean_absolute_median_shift": 3.663671031803978
+          },
+          "centered": {
+            "MAE": 11.208432871581078,
+            "RMSE": 17.569758688912568,
+            "CRPS": 8.2224637017694,
+            "coverage90": 0.8283664459161147,
+            "width90": 35.66916145965391,
+            "sample_std": 11.388874420421784,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 72.9917005910269,
+            "energy_score": 22.982222104573854,
+            "variogram": 2.455642805082773,
+            "peak_MAE": 12.494237405969606,
+            "increment_MAE": 5.568980880288889,
+            "peak_hour_accuracy": 0.47516556291390727,
+            "total_variation": 35.39114753831771,
+            "mean_absolute_median_shift": 0.0
+          },
+          "asymmetric": {
+            "MAE": 11.208432871581078,
+            "RMSE": 17.569758688912568,
+            "CRPS": 8.133651190220036,
+            "coverage90": 0.890728476821192,
+            "width90": 44.53303607593769,
+            "sample_std": 14.322639230591431,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 66.7874809899843,
+            "energy_score": 22.71064859840631,
+            "variogram": 2.5717391757199826,
+            "peak_MAE": 12.579700848697025,
+            "increment_MAE": 5.568980880288889,
+            "peak_hour_accuracy": 0.47516556291390727,
+            "total_variation": 40.82329947708061,
+            "mean_absolute_median_shift": 0.0
+          }
+        },
+        "test": {
+          "raw": {
+            "MAE": 15.443619985722384,
+            "RMSE": 23.16757626199365,
+            "CRPS": 11.127301369162469,
+            "coverage90": 0.8459702330805954,
+            "width90": 51.4595538683267,
+            "sample_std": 16.09972773514425,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 93.59013221872488,
+            "energy_score": 31.516191044382875,
+            "variogram": 3.34259008921015,
+            "peak_MAE": 16.578173696040704,
+            "increment_MAE": 9.405938975551898,
+            "peak_hour_accuracy": 0.5122156697556866,
+            "total_variation": 57.430506345633646,
+            "mean_absolute_median_shift": 4.615308330270622
+          },
+          "centered": {
+            "MAE": 14.9569760749864,
+            "RMSE": 22.925008725627315,
+            "CRPS": 10.92983949879774,
+            "coverage90": 0.8369839932603201,
+            "width90": 50.47386521207949,
+            "sample_std": 15.88684981678254,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 94.2804181582286,
+            "energy_score": 30.885272749072616,
+            "variogram": 3.1630124034332225,
+            "peak_MAE": 16.238330581697,
+            "increment_MAE": 8.239965870277839,
+            "peak_hour_accuracy": 0.5324347093513058,
+            "total_variation": 53.48905232497122,
+            "mean_absolute_median_shift": 0.0
+          },
+          "asymmetric": {
+            "MAE": 14.9569760749864,
+            "RMSE": 22.925008725627315,
+            "CRPS": 10.888770506446507,
+            "coverage90": 0.9008705419825892,
+            "width90": 62.94864153128963,
+            "sample_std": 19.91312912566936,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 88.75357964678733,
+            "energy_score": 30.771754585009266,
+            "variogram": 3.262703505978541,
+            "peak_MAE": 16.45629265273304,
+            "increment_MAE": 8.239965870277839,
+            "peak_hour_accuracy": 0.5324347093513058,
+            "total_variation": 60.77096075077228,
+            "mean_absolute_median_shift": 0.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 43,
+      "arm": "baseline",
+      "parameters": 63238,
+      "epochs_steps": 8000,
+      "reached_cap": false,
+      "lower_factor": 1.1769283834695923,
+      "upper_factor": 1.3406080822626767,
+      "evaluation": {
+        "val": {
+          "raw": {
+            "MAE": 11.37968654611516,
+            "RMSE": 17.364928449064678,
+            "CRPS": 8.273778150194424,
+            "coverage90": 0.8761037527593819,
+            "width90": 40.048523597106765,
+            "sample_std": 12.672348992559947,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 70.61444715948295,
+            "energy_score": 23.18134023312734,
+            "variogram": 2.822479416719505,
+            "peak_MAE": 13.012095694510352,
+            "increment_MAE": 6.400752739558946,
+            "peak_hour_accuracy": 0.4139072847682119,
+            "total_variation": 49.251872546374535,
+            "mean_absolute_median_shift": 3.549034330002947
+          },
+          "centered": {
+            "MAE": 11.208432871581078,
+            "RMSE": 17.569758688912568,
+            "CRPS": 8.245204093702187,
+            "coverage90": 0.8678256070640177,
+            "width90": 38.686094435226266,
+            "sample_std": 12.350167686965955,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 72.2542949337167,
+            "energy_score": 23.068429851624927,
+            "variogram": 2.6723497132434675,
+            "peak_MAE": 12.931750392035537,
+            "increment_MAE": 5.568980880288889,
+            "peak_hour_accuracy": 0.47516556291390727,
+            "total_variation": 45.84851149296192,
+            "mean_absolute_median_shift": 0.0
+          },
+          "asymmetric": {
+            "MAE": 11.208432871581078,
+            "RMSE": 17.569758688912568,
+            "CRPS": 8.222812893601594,
+            "coverage90": 0.9183222958057395,
+            "width90": 48.64296061633261,
+            "sample_std": 15.639236228736682,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 67.33973986924335,
+            "energy_score": 23.025596277903297,
+            "variogram": 2.964809022566737,
+            "peak_MAE": 13.739457556115601,
+            "increment_MAE": 5.568980880288889,
+            "peak_hour_accuracy": 0.47516556291390727,
+            "total_variation": 54.75864493616276,
+            "mean_absolute_median_shift": 0.0
+          }
+        },
+        "test": {
+          "raw": {
+            "MAE": 15.56470537533823,
+            "RMSE": 23.225735711067315,
+            "CRPS": 11.2629124102333,
+            "coverage90": 0.854675652906487,
+            "width90": 52.56015028296076,
+            "sample_std": 16.45693243051464,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 95.37230949798216,
+            "energy_score": 31.814779931473684,
+            "variogram": 3.4755425599404837,
+            "peak_MAE": 17.160977356355534,
+            "increment_MAE": 9.231168704687695,
+            "peak_hour_accuracy": 0.4945240101095198,
+            "total_variation": 64.1511223588441,
+            "mean_absolute_median_shift": 4.382378840732695
+          },
+          "centered": {
+            "MAE": 14.9569760749864,
+            "RMSE": 22.925008725627315,
+            "CRPS": 10.988232940249649,
+            "coverage90": 0.8517270429654591,
+            "width90": 51.43669742297347,
+            "sample_std": 16.194853823052245,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 95.65995382000655,
+            "energy_score": 31.02664352802529,
+            "variogram": 3.2843368264588078,
+            "peak_MAE": 16.553691535660874,
+            "increment_MAE": 8.239965870277839,
+            "peak_hour_accuracy": 0.5324347093513058,
+            "total_variation": 60.5895440673193,
+            "mean_absolute_median_shift": 0.0
+          },
+          "asymmetric": {
+            "MAE": 14.9569760749864,
+            "RMSE": 22.925008725627315,
+            "CRPS": 10.979125156433566,
+            "coverage90": 0.9092951418140972,
+            "width90": 64.75698704135847,
+            "sample_std": 20.48618992748308,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 90.05881979546427,
+            "energy_score": 31.026408889019933,
+            "variogram": 3.498347990922676,
+            "peak_MAE": 17.28348627328917,
+            "increment_MAE": 8.239965870277839,
+            "peak_hour_accuracy": 0.5324347093513058,
+            "total_variation": 70.55281839355206,
+            "mean_absolute_median_shift": 0.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 43,
+      "arm": "single_residual",
+      "parameters": 63238,
+      "epochs_steps": 12000,
+      "reached_cap": true,
+      "lower_factor": 1.2442009873081268,
+      "upper_factor": 1.3603196051438546,
+      "evaluation": {
+        "val": {
+          "raw": {
+            "MAE": 11.44209427365141,
+            "RMSE": 17.53786669178748,
+            "CRPS": 8.275096718903697,
+            "coverage90": 0.8567880794701986,
+            "width90": 38.066562480800194,
+            "sample_std": 12.066288439274922,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 70.12008813390669,
+            "energy_score": 23.205411502365266,
+            "variogram": 2.6792491550423523,
+            "peak_MAE": 12.917968753157862,
+            "increment_MAE": 6.526275878868356,
+            "peak_hour_accuracy": 0.3973509933774834,
+            "total_variation": 41.9968671739588,
+            "mean_absolute_median_shift": 4.002620146159601
+          },
+          "centered": {
+            "MAE": 11.208432871581078,
+            "RMSE": 17.569758688912568,
+            "CRPS": 8.205286055631166,
+            "coverage90": 0.8460264900662252,
+            "width90": 36.7149448315212,
+            "sample_std": 11.766759254444876,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 71.73813477382642,
+            "energy_score": 22.92805903519982,
+            "variogram": 2.517090681641624,
+            "peak_MAE": 12.576333539622114,
+            "increment_MAE": 5.568980880288889,
+            "peak_hour_accuracy": 0.47516556291390727,
+            "total_variation": 38.39844492875708,
+            "mean_absolute_median_shift": 0.0
+          },
+          "asymmetric": {
+            "MAE": 11.208432871581078,
+            "RMSE": 17.569758688912568,
+            "CRPS": 8.154097235343453,
+            "coverage90": 0.9116997792494481,
+            "width90": 47.47246236059545,
+            "sample_std": 15.341684252389081,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 66.3291949942095,
+            "energy_score": 22.766663720109726,
+            "variogram": 2.713971864714351,
+            "peak_MAE": 12.900709543401783,
+            "increment_MAE": 5.568980880288889,
+            "peak_hour_accuracy": 0.47516556291390727,
+            "total_variation": 45.91121007145733,
+            "mean_absolute_median_shift": 0.0
+          }
+        },
+        "test": {
+          "raw": {
+            "MAE": 15.590146421214497,
+            "RMSE": 23.35014530244789,
+            "CRPS": 11.240103370038163,
+            "coverage90": 0.8435832631283348,
+            "width90": 50.923474520560355,
+            "sample_std": 15.946394117225143,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 94.05797676005012,
+            "energy_score": 31.763492405767643,
+            "variogram": 3.3945409039562806,
+            "peak_MAE": 16.93116628973044,
+            "increment_MAE": 9.173163427177757,
+            "peak_hour_accuracy": 0.5046335299073293,
+            "total_variation": 56.746855067896,
+            "mean_absolute_median_shift": 4.730834754199581
+          },
+          "centered": {
+            "MAE": 14.9569760749864,
+            "RMSE": 22.925008725627315,
+            "CRPS": 10.941507174649837,
+            "coverage90": 0.8438640831227183,
+            "width90": 49.7779003591699,
+            "sample_std": 15.695712988035165,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 94.59809554932859,
+            "energy_score": 30.89964106422159,
+            "variogram": 3.191242350978463,
+            "peak_MAE": 16.29479744106456,
+            "increment_MAE": 8.239965870277839,
+            "peak_hour_accuracy": 0.5324347093513058,
+            "total_variation": 53.944734751102025,
+            "mean_absolute_median_shift": 0.0
+          },
+          "asymmetric": {
+            "MAE": 14.9569760749864,
+            "RMSE": 22.925008725627315,
+            "CRPS": 10.905538207173375,
+            "coverage90": 0.9104184217916316,
+            "width90": 64.53373078640864,
+            "sample_std": 20.455598522400752,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 88.51010379273976,
+            "energy_score": 30.799304316562527,
+            "variogram": 3.3282829647720384,
+            "peak_MAE": 16.58606102076185,
+            "increment_MAE": 8.239965870277839,
+            "peak_hour_accuracy": 0.5324347093513058,
+            "total_variation": 62.736686964441816,
+            "mean_absolute_median_shift": 0.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 43,
+      "arm": "shared_loop2",
+      "parameters": 63238,
+      "epochs_steps": 8000,
+      "reached_cap": false,
+      "lower_factor": 1.2199730712148744,
+      "upper_factor": 1.3400725960436832,
+      "evaluation": {
+        "val": {
+          "raw": {
+            "MAE": 11.411877441353619,
+            "RMSE": 17.415697628248054,
+            "CRPS": 8.292219760988765,
+            "coverage90": 0.8730684326710817,
+            "width90": 39.57231306029735,
+            "sample_std": 12.54154462702556,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 71.04110748299438,
+            "energy_score": 23.203958924709585,
+            "variogram": 2.7616089999119247,
+            "peak_MAE": 12.812024883876573,
+            "increment_MAE": 6.338413580206057,
+            "peak_hour_accuracy": 0.423841059602649,
+            "total_variation": 48.022569354318904,
+            "mean_absolute_median_shift": 3.5467268812447523
+          },
+          "centered": {
+            "MAE": 11.208432871581078,
+            "RMSE": 17.569758688912568,
+            "CRPS": 8.242353947723595,
+            "coverage90": 0.8628587196467992,
+            "width90": 38.434308875652306,
+            "sample_std": 12.273314008842654,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 72.48966123638613,
+            "energy_score": 23.04490138933022,
+            "variogram": 2.649552023384234,
+            "peak_MAE": 12.882614096318255,
+            "increment_MAE": 5.568980880288889,
+            "peak_hour_accuracy": 0.47516556291390727,
+            "total_variation": 45.03987602388089,
+            "mean_absolute_median_shift": 0.0
+          },
+          "asymmetric": {
+            "MAE": 11.208432871581078,
+            "RMSE": 17.569758688912568,
+            "CRPS": 8.233668106861227,
+            "coverage90": 0.9185982339955849,
+            "width90": 48.834291925043175,
+            "sample_std": 15.702760403937871,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 67.62489545972912,
+            "energy_score": 23.030037932095862,
+            "variogram": 2.9396320805722826,
+            "peak_MAE": 13.657092848196827,
+            "increment_MAE": 5.568980880288889,
+            "peak_hour_accuracy": 0.47516556291390727,
+            "total_variation": 54.162816272283244,
+            "mean_absolute_median_shift": 0.0
+          }
+        },
+        "test": {
+          "raw": {
+            "MAE": 15.553060879770271,
+            "RMSE": 23.286802342241213,
+            "CRPS": 11.251784445652273,
+            "coverage90": 0.8545352429092952,
+            "width90": 52.37343964200446,
+            "sample_std": 16.419256224176564,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 95.04107831303106,
+            "energy_score": 31.749383058660396,
+            "variogram": 3.4191334600554195,
+            "peak_MAE": 17.09140575926346,
+            "increment_MAE": 9.155876257686728,
+            "peak_hour_accuracy": 0.5012636899747261,
+            "total_variation": 63.03422659706818,
+            "mean_absolute_median_shift": 4.474994525526789
+          },
+          "centered": {
+            "MAE": 14.9569760749864,
+            "RMSE": 22.925008725627315,
+            "CRPS": 10.973447473066935,
+            "coverage90": 0.8482167930356641,
+            "width90": 51.391848448302134,
+            "sample_std": 16.189906100860046,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 95.27434875042087,
+            "energy_score": 30.987326092030624,
+            "variogram": 3.2680884050471626,
+            "peak_MAE": 16.52807540428317,
+            "increment_MAE": 8.239965870277839,
+            "peak_hour_accuracy": 0.5324347093513058,
+            "total_variation": 60.05633138151801,
+            "mean_absolute_median_shift": 0.0
+          },
+          "asymmetric": {
+            "MAE": 14.9569760749864,
+            "RMSE": 22.925008725627315,
+            "CRPS": 10.974494111015991,
+            "coverage90": 0.9128053917438922,
+            "width90": 65.50408237252748,
+            "sample_std": 20.72617046068987,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 89.74276285995222,
+            "energy_score": 31.012883155025918,
+            "variogram": 3.483137160399282,
+            "peak_MAE": 17.21729698305169,
+            "increment_MAE": 8.239965870277839,
+            "peak_hour_accuracy": 0.5324347093513058,
+            "total_variation": 70.43025162534965,
+            "mean_absolute_median_shift": 0.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 43,
+      "arm": "independent2",
+      "parameters": 79750,
+      "epochs_steps": 8000,
+      "reached_cap": false,
+      "lower_factor": 1.2175632908638694,
+      "upper_factor": 1.3363168465035216,
+      "evaluation": {
+        "val": {
+          "raw": {
+            "MAE": 11.409656118609783,
+            "RMSE": 17.42008639088933,
+            "CRPS": 8.289793043932427,
+            "coverage90": 0.8705849889624724,
+            "width90": 39.30276321933232,
+            "sample_std": 12.45091730699617,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 71.15441657944231,
+            "energy_score": 23.194445088683576,
+            "variogram": 2.7363698552629336,
+            "peak_MAE": 12.746969043024329,
+            "increment_MAE": 6.3114043144200815,
+            "peak_hour_accuracy": 0.42218543046357615,
+            "total_variation": 47.21916294730697,
+            "mean_absolute_median_shift": 3.517688643956191
+          },
+          "centered": {
+            "MAE": 11.208432871581078,
+            "RMSE": 17.569758688912568,
+            "CRPS": 8.241084500808421,
+            "coverage90": 0.8617549668874173,
+            "width90": 38.18841937223067,
+            "sample_std": 12.189157487279898,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 72.59728417668173,
+            "energy_score": 23.039314771743754,
+            "variogram": 2.6281866030518994,
+            "peak_MAE": 12.824112392813953,
+            "increment_MAE": 5.568980880288889,
+            "peak_hour_accuracy": 0.47516556291390727,
+            "total_variation": 44.30592912874022,
+            "mean_absolute_median_shift": 0.0
+          },
+          "asymmetric": {
+            "MAE": 11.208432871581078,
+            "RMSE": 17.569758688912568,
+            "CRPS": 8.225140486319305,
+            "coverage90": 0.9166666666666666,
+            "width90": 48.41618519274775,
+            "sample_std": 15.560414637570194,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 67.62565298073275,
+            "energy_score": 23.000693952935244,
+            "variogram": 2.9021811705346092,
+            "peak_MAE": 13.528450914732794,
+            "increment_MAE": 5.568980880288889,
+            "peak_hour_accuracy": 0.47516556291390727,
+            "total_variation": 53.11137821192371,
+            "mean_absolute_median_shift": 0.0
+          }
+        },
+        "test": {
+          "raw": {
+            "MAE": 15.544471489114395,
+            "RMSE": 23.28422841505346,
+            "CRPS": 11.246676043775047,
+            "coverage90": 0.8536927829261444,
+            "width90": 52.23457486598017,
+            "sample_std": 16.371184449355795,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 95.09581452128393,
+            "energy_score": 31.734102151269244,
+            "variogram": 3.403839770734085,
+            "peak_MAE": 17.05575611978995,
+            "increment_MAE": 9.135502291729999,
+            "peak_hour_accuracy": 0.5054759898904801,
+            "total_variation": 62.48046320417985,
+            "mean_absolute_median_shift": 4.449816532506262
+          },
+          "centered": {
+            "MAE": 14.9569760749864,
+            "RMSE": 22.925008725627315,
+            "CRPS": 10.971471477149082,
+            "coverage90": 0.847655153046897,
+            "width90": 51.270776147608515,
+            "sample_std": 16.146721679085697,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 95.29571510795975,
+            "energy_score": 30.982368252724463,
+            "variogram": 3.2569583146271968,
+            "peak_MAE": 16.494062485231407,
+            "increment_MAE": 8.239965870277839,
+            "peak_hour_accuracy": 0.5324347093513058,
+            "total_variation": 59.570941688103765,
+            "mean_absolute_median_shift": 0.0
+          },
+          "asymmetric": {
+            "MAE": 14.9569760749864,
+            "RMSE": 22.925008725627315,
+            "CRPS": 10.967878568950557,
+            "coverage90": 0.9116821117663577,
+            "width90": 65.19844755957531,
+            "sample_std": 20.622540829151113,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 89.71629818078036,
+            "energy_score": 30.991428092411986,
+            "variogram": 3.461065959607486,
+            "peak_MAE": 17.13623789886638,
+            "increment_MAE": 8.239965870277839,
+            "peak_hour_accuracy": 0.5324347093513058,
+            "total_variation": 69.67744524396625,
+            "mean_absolute_median_shift": 0.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 44,
+      "arm": "baseline",
+      "parameters": 63238,
+      "epochs_steps": 8000,
+      "reached_cap": false,
+      "lower_factor": 1.1981970662170958,
+      "upper_factor": 1.3369673130127384,
+      "evaluation": {
+        "val": {
+          "raw": {
+            "MAE": 11.270888148554114,
+            "RMSE": 17.283455807664996,
+            "CRPS": 8.202557444975277,
+            "coverage90": 0.8785871964679912,
+            "width90": 39.53090466242489,
+            "sample_std": 12.502415239125286,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 70.58480220009423,
+            "energy_score": 22.96245421411468,
+            "variogram": 2.7785001783413508,
+            "peak_MAE": 13.147676303686685,
+            "increment_MAE": 6.243192277365173,
+            "peak_hour_accuracy": 0.4652317880794702,
+            "total_variation": 48.468130266943646,
+            "mean_absolute_median_shift": 3.2391195497855905
+          },
+          "centered": {
+            "MAE": 11.208432871581078,
+            "RMSE": 17.569758688912568,
+            "CRPS": 8.245191028741957,
+            "coverage90": 0.8628587196467992,
+            "width90": 38.203949867415886,
+            "sample_std": 12.188583840040984,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 72.63247965311109,
+            "energy_score": 23.065794503241197,
+            "variogram": 2.6508936282626614,
+            "peak_MAE": 12.908573164598437,
+            "increment_MAE": 5.568980880288889,
+            "peak_hour_accuracy": 0.47516556291390727,
+            "total_variation": 45.30213575547727,
+            "mean_absolute_median_shift": 0.0
+          },
+          "asymmetric": {
+            "MAE": 11.208432871581078,
+            "RMSE": 17.569758688912568,
+            "CRPS": 8.220879947677386,
+            "coverage90": 0.9172185430463576,
+            "width90": 48.151514785670955,
+            "sample_std": 15.46687253360216,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 67.58313060295168,
+            "energy_score": 23.00732474063217,
+            "variogram": 2.927602476281843,
+            "peak_MAE": 13.61650666714031,
+            "increment_MAE": 5.568980880288889,
+            "peak_hour_accuracy": 0.47516556291390727,
+            "total_variation": 54.17737410167879,
+            "mean_absolute_median_shift": 0.0
+          }
+        },
+        "test": {
+          "raw": {
+            "MAE": 15.354901761695329,
+            "RMSE": 23.04220003559484,
+            "CRPS": 11.110568102427713,
+            "coverage90": 0.8594495928110082,
+            "width90": 52.32799532027165,
+            "sample_std": 16.40410677047502,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 94.32442498430714,
+            "energy_score": 31.416509996281402,
+            "variogram": 3.3982321703476908,
+            "peak_MAE": 16.976463883487536,
+            "increment_MAE": 9.10420956454964,
+            "peak_hour_accuracy": 0.510530749789385,
+            "total_variation": 63.04794455920179,
+            "mean_absolute_median_shift": 3.9051811183778984
+          },
+          "centered": {
+            "MAE": 14.9569760749864,
+            "RMSE": 22.925008725627315,
+            "CRPS": 10.97052605618258,
+            "coverage90": 0.8521482729570345,
+            "width90": 51.294534794138094,
+            "sample_std": 16.15818158959991,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 95.23834411527834,
+            "energy_score": 30.975869542590196,
+            "variogram": 3.265427543850933,
+            "peak_MAE": 16.47828516524784,
+            "increment_MAE": 8.239965870277839,
+            "peak_hour_accuracy": 0.5324347093513058,
+            "total_variation": 59.90980782960325,
+            "mean_absolute_median_shift": 0.0
+          },
+          "asymmetric": {
+            "MAE": 14.9569760749864,
+            "RMSE": 22.925008725627315,
+            "CRPS": 10.963170994652488,
+            "coverage90": 0.9123841617523167,
+            "width90": 64.83261264981616,
+            "sample_std": 20.513608561542444,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 89.74904755166621,
+            "energy_score": 30.968219849184763,
+            "variogram": 3.463290135491585,
+            "peak_MAE": 17.10935644527534,
+            "increment_MAE": 8.239965870277839,
+            "peak_hour_accuracy": 0.5324347093513058,
+            "total_variation": 69.82858826618987,
+            "mean_absolute_median_shift": 0.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 44,
+      "arm": "single_residual",
+      "parameters": 63238,
+      "epochs_steps": 11000,
+      "reached_cap": false,
+      "lower_factor": 1.2336939589262255,
+      "upper_factor": 1.3674031180689283,
+      "evaluation": {
+        "val": {
+          "raw": {
+            "MAE": 11.42790299430325,
+            "RMSE": 17.60829022789812,
+            "CRPS": 8.309843927315782,
+            "coverage90": 0.859271523178808,
+            "width90": 37.48088905416576,
+            "sample_std": 11.88433776658379,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 72.47873267653763,
+            "energy_score": 23.27457750063556,
+            "variogram": 2.649606132150966,
+            "peak_MAE": 12.620655280864792,
+            "increment_MAE": 6.3696147422916845,
+            "peak_hour_accuracy": 0.4552980132450331,
+            "total_variation": 43.58022120259761,
+            "mean_absolute_median_shift": 3.6492993655608386
+          },
+          "centered": {
+            "MAE": 11.208432871581078,
+            "RMSE": 17.569758688912568,
+            "CRPS": 8.22934917310301,
+            "coverage90": 0.8308498896247241,
+            "width90": 36.60172108616062,
+            "sample_std": 11.6865375471547,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 73.52469864182719,
+            "energy_score": 23.000310704173103,
+            "variogram": 2.545645831215909,
+            "peak_MAE": 12.6372676963443,
+            "increment_MAE": 5.568980880288889,
+            "peak_hour_accuracy": 0.47516556291390727,
+            "total_variation": 40.47462140926506,
+            "mean_absolute_median_shift": 0.0
+          },
+          "asymmetric": {
+            "MAE": 11.208432871581078,
+            "RMSE": 17.569758688912568,
+            "CRPS": 8.18019127847667,
+            "coverage90": 0.8956953642384106,
+            "width90": 47.3575328245328,
+            "sample_std": 15.230705805909682,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 67.41829978304513,
+            "energy_score": 22.854499364040095,
+            "variogram": 2.78205752698704,
+            "peak_MAE": 13.110868088757586,
+            "increment_MAE": 5.568980880288889,
+            "peak_hour_accuracy": 0.47516556291390727,
+            "total_variation": 48.763349429411946,
+            "mean_absolute_median_shift": 0.0
+          }
+        },
+        "test": {
+          "raw": {
+            "MAE": 15.371854148999724,
+            "RMSE": 23.145571241227046,
+            "CRPS": 11.111952133507243,
+            "coverage90": 0.8487784330244313,
+            "width90": 51.11601347356858,
+            "sample_std": 16.023166235225435,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 94.4341302033992,
+            "energy_score": 31.354783865026963,
+            "variogram": 3.3089101749450154,
+            "peak_MAE": 16.507892991076424,
+            "increment_MAE": 9.04700262476239,
+            "peak_hour_accuracy": 0.5223251895534962,
+            "total_variation": 59.07079141045612,
+            "mean_absolute_median_shift": 4.358000512086577
+          },
+          "centered": {
+            "MAE": 14.9569760749864,
+            "RMSE": 22.925008725627315,
+            "CRPS": 10.95345973331188,
+            "coverage90": 0.8334737433305252,
+            "width90": 50.28973479423467,
+            "sample_std": 15.837666239299079,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 95.10123539242655,
+            "energy_score": 30.921123857239063,
+            "variogram": 3.2082417969633563,
+            "peak_MAE": 16.324056153299434,
+            "increment_MAE": 8.239965870277839,
+            "peak_hour_accuracy": 0.5324347093513058,
+            "total_variation": 56.136953480568614,
+            "mean_absolute_median_shift": 0.0
+          },
+          "asymmetric": {
+            "MAE": 14.9569760749864,
+            "RMSE": 22.925008725627315,
+            "CRPS": 10.937038721988118,
+            "coverage90": 0.9012917719741645,
+            "width90": 65.20129080873026,
+            "sample_std": 20.631696227943205,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 89.23061225730731,
+            "energy_score": 30.877656609203413,
+            "variogram": 3.378931961927997,
+            "peak_MAE": 16.789229706744813,
+            "increment_MAE": 8.239965870277839,
+            "peak_hour_accuracy": 0.5324347093513058,
+            "total_variation": 65.80071451683912,
+            "mean_absolute_median_shift": 0.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 44,
+      "arm": "shared_loop2",
+      "parameters": 63238,
+      "epochs_steps": 12000,
+      "reached_cap": true,
+      "lower_factor": 1.2006103492145666,
+      "upper_factor": 1.3275395527876037,
+      "evaluation": {
+        "val": {
+          "raw": {
+            "MAE": 11.483991731344732,
+            "RMSE": 17.631580183185104,
+            "CRPS": 8.333233152405437,
+            "coverage90": 0.8438189845474614,
+            "width90": 36.46152135741631,
+            "sample_std": 11.545681867264669,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 72.2618193850612,
+            "energy_score": 23.337948730737452,
+            "variogram": 2.5701467384218253,
+            "peak_MAE": 12.644271962690038,
+            "increment_MAE": 6.209883975982666,
+            "peak_hour_accuracy": 0.445364238410596,
+            "total_variation": 39.18047035767977,
+            "mean_absolute_median_shift": 3.9779362135811422
+          },
+          "centered": {
+            "MAE": 11.208432871581078,
+            "RMSE": 17.569758688912568,
+            "CRPS": 8.22648579387837,
+            "coverage90": 0.8269867549668874,
+            "width90": 35.41375219796519,
+            "sample_std": 11.315649797997516,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 73.46959725648213,
+            "energy_score": 22.992674382463708,
+            "variogram": 2.470194933787661,
+            "peak_MAE": 12.484104632788542,
+            "increment_MAE": 5.568980880288889,
+            "peak_hour_accuracy": 0.47516556291390727,
+            "total_variation": 36.64012752771699,
+            "mean_absolute_median_shift": 0.0
+          },
+          "asymmetric": {
+            "MAE": 11.208432871581078,
+            "RMSE": 17.569758688912568,
+            "CRPS": 8.139578686448754,
+            "coverage90": 0.8896247240618101,
+            "width90": 44.67167591914543,
+            "sample_std": 14.377999123118029,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 67.10962283722095,
+            "energy_score": 22.72870914802212,
+            "variogram": 2.6175431798649518,
+            "peak_MAE": 12.639876534371064,
+            "increment_MAE": 5.568980880288889,
+            "peak_hour_accuracy": 0.47516556291390727,
+            "total_variation": 42.73518569261095,
+            "mean_absolute_median_shift": 0.0
+          }
+        },
+        "test": {
+          "raw": {
+            "MAE": 15.56649440649151,
+            "RMSE": 23.32305435900945,
+            "CRPS": 11.196516057890626,
+            "coverage90": 0.8423195731536085,
+            "width90": 51.283562445004506,
+            "sample_std": 16.044895487383172,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 93.66693569050516,
+            "energy_score": 31.625494148051086,
+            "variogram": 3.3025632540379246,
+            "peak_MAE": 16.811049753010725,
+            "increment_MAE": 9.064865235872599,
+            "peak_hour_accuracy": 0.506318449873631,
+            "total_variation": 55.73882331054553,
+            "mean_absolute_median_shift": 4.764291466929581
+          },
+          "centered": {
+            "MAE": 14.9569760749864,
+            "RMSE": 22.925008725627315,
+            "CRPS": 10.918823083807423,
+            "coverage90": 0.8364223532715529,
+            "width90": 50.27275475304928,
+            "sample_std": 15.826696429177819,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 94.02647026108902,
+            "energy_score": 30.84501438510752,
+            "variogram": 3.1705506219593564,
+            "peak_MAE": 16.238807325759037,
+            "increment_MAE": 8.239965870277839,
+            "peak_hour_accuracy": 0.5324347093513058,
+            "total_variation": 53.93239924172785,
+            "mean_absolute_median_shift": 0.0
+          },
+          "asymmetric": {
+            "MAE": 14.9569760749864,
+            "RMSE": 22.925008725627315,
+            "CRPS": 10.879914083837237,
+            "coverage90": 0.8998876720022465,
+            "width90": 63.42181482267991,
+            "sample_std": 20.06475491950681,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 88.6236559653359,
+            "energy_score": 30.730386809711817,
+            "variogram": 3.282770743868326,
+            "peak_MAE": 16.487121874883606,
+            "increment_MAE": 8.239965870277839,
+            "peak_hour_accuracy": 0.5324347093513058,
+            "total_variation": 61.71390881930748,
+            "mean_absolute_median_shift": 0.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 44,
+      "arm": "independent2",
+      "parameters": 79750,
+      "epochs_steps": 12000,
+      "reached_cap": true,
+      "lower_factor": 1.2013260680856925,
+      "upper_factor": 1.327611650683021,
+      "evaluation": {
+        "val": {
+          "raw": {
+            "MAE": 11.475513933247026,
+            "RMSE": 17.635386492747106,
+            "CRPS": 8.3298652379556,
+            "coverage90": 0.8418874172185431,
+            "width90": 36.25259279457411,
+            "sample_std": 11.482386474818117,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 72.37293312502223,
+            "energy_score": 23.329747734043355,
+            "variogram": 2.555485263370699,
+            "peak_MAE": 12.626922623211184,
+            "increment_MAE": 6.183528402151651,
+            "peak_hour_accuracy": 0.445364238410596,
+            "total_variation": 38.682538167622134,
+            "mean_absolute_median_shift": 3.9304814340040974
+          },
+          "centered": {
+            "MAE": 11.208432871581078,
+            "RMSE": 17.569758688912568,
+            "CRPS": 8.227049711580792,
+            "coverage90": 0.8247792494481236,
+            "width90": 35.24841779340428,
+            "sample_std": 11.263255036985091,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 73.609930601883,
+            "energy_score": 22.997830308214812,
+            "variogram": 2.4634816736540293,
+            "peak_MAE": 12.471059934587668,
+            "increment_MAE": 5.568980880288889,
+            "peak_hour_accuracy": 0.47516556291390727,
+            "total_variation": 36.21589229898732,
+            "mean_absolute_median_shift": 0.0
+          },
+          "asymmetric": {
+            "MAE": 11.208432871581078,
+            "RMSE": 17.569758688912568,
+            "CRPS": 8.136152840108824,
+            "coverage90": 0.8882450331125827,
+            "width90": 44.48419504635956,
+            "sample_std": 14.318406336648428,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 67.12769065650852,
+            "energy_score": 22.72131951753425,
+            "variogram": 2.603323618071503,
+            "peak_MAE": 12.604382709739557,
+            "increment_MAE": 5.568980880288889,
+            "peak_hour_accuracy": 0.47516556291390727,
+            "total_variation": 42.18152873668229,
+            "mean_absolute_median_shift": 0.0
+          }
+        },
+        "test": {
+          "raw": {
+            "MAE": 15.55461187290362,
+            "RMSE": 23.321467014092605,
+            "CRPS": 11.190326289623854,
+            "coverage90": 0.8424599831508003,
+            "width90": 51.21002381942607,
+            "sample_std": 16.02287635501338,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 93.69258229829596,
+            "energy_score": 31.610166579362037,
+            "variogram": 3.294733061391235,
+            "peak_MAE": 16.79192294608472,
+            "increment_MAE": 9.044506774233888,
+            "peak_hour_accuracy": 0.5088458298230834,
+            "total_variation": 55.48008837244331,
+            "mean_absolute_median_shift": 4.723269574754767
+          },
+          "centered": {
+            "MAE": 14.9569760749864,
+            "RMSE": 22.925008725627315,
+            "CRPS": 10.918394171034896,
+            "coverage90": 0.8351586632968268,
+            "width90": 50.2311030329846,
+            "sample_std": 15.812988924072007,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 94.0382939308772,
+            "energy_score": 30.848185308407807,
+            "variogram": 3.1682338092237368,
+            "peak_MAE": 16.239411114474166,
+            "increment_MAE": 8.239965870277839,
+            "peak_hour_accuracy": 0.5324347093513058,
+            "total_variation": 53.71243874054726,
+            "mean_absolute_median_shift": 0.0
+          },
+          "asymmetric": {
+            "MAE": 14.9569760749864,
+            "RMSE": 22.925008725627315,
+            "CRPS": 10.878341119834747,
+            "coverage90": 0.8991856220162876,
+            "width90": 63.39453767245954,
+            "sample_std": 20.05568710856684,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 88.65283955397778,
+            "energy_score": 30.72903453517545,
+            "variogram": 3.2778442106666694,
+            "peak_MAE": 16.46671876490249,
+            "increment_MAE": 8.239965870277839,
+            "peak_hour_accuracy": 0.5324347093513058,
+            "total_variation": 61.43295151662582,
+            "mean_absolute_median_shift": 0.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 45,
+      "arm": "baseline",
+      "parameters": 63238,
+      "epochs_steps": 11000,
+      "reached_cap": false,
+      "lower_factor": 1.209904207853003,
+      "upper_factor": 1.3736098595227537,
+      "evaluation": {
+        "val": {
+          "raw": {
+            "MAE": 11.350966861705906,
+            "RMSE": 17.41854977241175,
+            "CRPS": 8.274864329945968,
+            "coverage90": 0.8402317880794702,
+            "width90": 36.61814118547417,
+            "sample_std": 11.566806202997672,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 72.48834034896582,
+            "energy_score": 23.19780203493476,
+            "variogram": 2.6824603867927332,
+            "peak_MAE": 13.038118774527746,
+            "increment_MAE": 6.2803450537043695,
+            "peak_hour_accuracy": 0.45364238410596025,
+            "total_variation": 40.92521302919992,
+            "mean_absolute_median_shift": 3.3608329527894196
+          },
+          "centered": {
+            "MAE": 11.208432871581078,
+            "RMSE": 17.569758688912568,
+            "CRPS": 8.248688401099837,
+            "coverage90": 0.8300220750551877,
+            "width90": 35.364646951746494,
+            "sample_std": 11.29285749314175,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 73.84693432616822,
+            "energy_score": 23.053592561797497,
+            "variogram": 2.5050674924437257,
+            "peak_MAE": 12.638479276702103,
+            "increment_MAE": 5.568980880288889,
+            "peak_hour_accuracy": 0.47516556291390727,
+            "total_variation": 37.586187644788154,
+            "mean_absolute_median_shift": 0.0
+          },
+          "asymmetric": {
+            "MAE": 11.208432871581078,
+            "RMSE": 17.569758688912568,
+            "CRPS": 8.155843653883387,
+            "coverage90": 0.8981788079470199,
+            "width90": 45.64778261316032,
+            "sample_std": 14.697478793881183,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 66.974841962495,
+            "energy_score": 22.78692522817111,
+            "variogram": 2.6905471038675914,
+            "peak_MAE": 12.932171793653083,
+            "increment_MAE": 5.568980880288889,
+            "peak_hour_accuracy": 0.47516556291390727,
+            "total_variation": 44.70878724524588,
+            "mean_absolute_median_shift": 0.0
+          }
+        },
+        "test": {
+          "raw": {
+            "MAE": 15.436152067990559,
+            "RMSE": 23.156919895323835,
+            "CRPS": 11.154881765298487,
+            "coverage90": 0.8375456332490874,
+            "width90": 49.89557265978252,
+            "sample_std": 15.61271410925854,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 95.11767627787839,
+            "energy_score": 31.607603703760923,
+            "variogram": 3.3752413145101,
+            "peak_MAE": 16.90923724540061,
+            "increment_MAE": 9.124379973825327,
+            "peak_hour_accuracy": 0.4919966301600674,
+            "total_variation": 57.52607758436963,
+            "mean_absolute_median_shift": 4.192597991059048
+          },
+          "centered": {
+            "MAE": 14.9569760749864,
+            "RMSE": 22.925008725627315,
+            "CRPS": 10.961935191309907,
+            "coverage90": 0.8326312833473744,
+            "width90": 48.915185942304305,
+            "sample_std": 15.396795202438243,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 95.82903238612923,
+            "energy_score": 30.960432005351016,
+            "variogram": 3.1869362689226097,
+            "peak_MAE": 16.301235458081575,
+            "increment_MAE": 8.239965870277839,
+            "peak_hour_accuracy": 0.5324347093513058,
+            "total_variation": 54.57431881457697,
+            "mean_absolute_median_shift": 0.0
+          },
+          "asymmetric": {
+            "MAE": 14.9569760749864,
+            "RMSE": 22.925008725627315,
+            "CRPS": 10.90379050671908,
+            "coverage90": 0.9011513619769728,
+            "width90": 63.175591610004886,
+            "sample_std": 19.997447769621036,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 89.02581234867893,
+            "energy_score": 30.806256566035145,
+            "variogram": 3.330087302244725,
+            "peak_MAE": 16.66482216719766,
+            "increment_MAE": 8.239965870277839,
+            "peak_hour_accuracy": 0.5324347093513058,
+            "total_variation": 63.551563793092214,
+            "mean_absolute_median_shift": 0.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 45,
+      "arm": "single_residual",
+      "parameters": 63238,
+      "epochs_steps": 12000,
+      "reached_cap": true,
+      "lower_factor": 1.2105846091607968,
+      "upper_factor": 1.367971081778264,
+      "evaluation": {
+        "val": {
+          "raw": {
+            "MAE": 11.31532102520629,
+            "RMSE": 17.696671891187027,
+            "CRPS": 8.255780643053985,
+            "coverage90": 0.8565121412803532,
+            "width90": 37.52481591022567,
+            "sample_std": 11.905470864598051,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 71.61342969193365,
+            "energy_score": 23.150588857594336,
+            "variogram": 2.627703399448684,
+            "peak_MAE": 12.875838420248979,
+            "increment_MAE": 6.247568916169223,
+            "peak_hour_accuracy": 0.4519867549668874,
+            "total_variation": 40.570264161186934,
+            "mean_absolute_median_shift": 3.4203553139119025
+          },
+          "centered": {
+            "MAE": 11.208432871581078,
+            "RMSE": 17.569758688912568,
+            "CRPS": 8.216544861946787,
+            "coverage90": 0.8405077262693157,
+            "width90": 36.53647827971602,
+            "sample_std": 11.683711423396037,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 72.49410015056219,
+            "energy_score": 22.96822635045625,
+            "variogram": 2.537942452496654,
+            "peak_MAE": 12.633987056202447,
+            "increment_MAE": 5.568980880288889,
+            "peak_hour_accuracy": 0.47516556291390727,
+            "total_variation": 38.6934650219643,
+            "mean_absolute_median_shift": 0.0
+          },
+          "asymmetric": {
+            "MAE": 11.208432871581078,
+            "RMSE": 17.569758688912568,
+            "CRPS": 8.154429766888429,
+            "coverage90": 0.9061810154525386,
+            "width90": 47.06015141825567,
+            "sample_std": 15.170528018266348,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 66.64415756670608,
+            "energy_score": 22.77701423765431,
+            "variogram": 2.7441035899744515,
+            "peak_MAE": 13.006614723728282,
+            "increment_MAE": 5.568980880288889,
+            "peak_hour_accuracy": 0.47516556291390727,
+            "total_variation": 46.14488800281965,
+            "mean_absolute_median_shift": 0.0
+          }
+        },
+        "test": {
+          "raw": {
+            "MAE": 15.451307557600664,
+            "RMSE": 23.43545371262025,
+            "CRPS": 11.168672095176968,
+            "coverage90": 0.8479359730412805,
+            "width90": 50.96256624048795,
+            "sample_std": 15.974844668734388,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 94.7837665954757,
+            "energy_score": 31.591316622778198,
+            "variogram": 3.3261931346776596,
+            "peak_MAE": 16.91063211500494,
+            "increment_MAE": 8.9940059819338,
+            "peak_hour_accuracy": 0.5197978096040438,
+            "total_variation": 55.445226598659296,
+            "mean_absolute_median_shift": 4.463068029415663
+          },
+          "centered": {
+            "MAE": 14.9569760749864,
+            "RMSE": 22.925008725627315,
+            "CRPS": 10.940553546222638,
+            "coverage90": 0.8351586632968268,
+            "width90": 50.156487984258625,
+            "sample_std": 15.793385993862557,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 94.67308992487403,
+            "energy_score": 30.90407334003593,
+            "variogram": 3.1987192296976006,
+            "peak_MAE": 16.292634644740982,
+            "increment_MAE": 8.239965870277839,
+            "peak_hour_accuracy": 0.5324347093513058,
+            "total_variation": 54.379029106492304,
+            "mean_absolute_median_shift": 0.0
+          },
+          "asymmetric": {
+            "MAE": 14.9569760749864,
+            "RMSE": 22.925008725627315,
+            "CRPS": 10.912601534316055,
+            "coverage90": 0.9033979219320416,
+            "width90": 64.6514715521873,
+            "sample_std": 20.46979284731569,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 89.02223943630057,
+            "energy_score": 30.824545281453915,
+            "variogram": 3.3446067965605715,
+            "peak_MAE": 16.648908073926815,
+            "increment_MAE": 8.239965870277839,
+            "peak_hour_accuracy": 0.5324347093513058,
+            "total_variation": 63.140875977090104,
+            "mean_absolute_median_shift": 0.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 45,
+      "arm": "shared_loop2",
+      "parameters": 63238,
+      "epochs_steps": 11000,
+      "reached_cap": false,
+      "lower_factor": 1.2154979160839803,
+      "upper_factor": 1.3614047840125278,
+      "evaluation": {
+        "val": {
+          "raw": {
+            "MAE": 11.29141312771812,
+            "RMSE": 17.382722505291834,
+            "CRPS": 8.22890228935915,
+            "coverage90": 0.847682119205298,
+            "width90": 36.75789607860657,
+            "sample_std": 11.59752415169239,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 72.02930352598365,
+            "energy_score": 23.067547488480855,
+            "variogram": 2.6560404599246232,
+            "peak_MAE": 12.868415568838056,
+            "increment_MAE": 6.443397536814608,
+            "peak_hour_accuracy": 0.4304635761589404,
+            "total_variation": 41.41380105770627,
+            "mean_absolute_median_shift": 3.3605449134586727
+          },
+          "centered": {
+            "MAE": 11.208432871581078,
+            "RMSE": 17.569758688912568,
+            "CRPS": 8.242274138893269,
+            "coverage90": 0.8305739514348786,
+            "width90": 35.491241170498014,
+            "sample_std": 11.319329088025949,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 73.85794052069404,
+            "energy_score": 23.0344167445537,
+            "variogram": 2.503169091971531,
+            "peak_MAE": 12.599839088044419,
+            "increment_MAE": 5.568980880288889,
+            "peak_hour_accuracy": 0.47516556291390727,
+            "total_variation": 37.93943518359112,
+            "mean_absolute_median_shift": 0.0
+          },
+          "asymmetric": {
+            "MAE": 11.208432871581078,
+            "RMSE": 17.569758688912568,
+            "CRPS": 8.156906126806671,
+            "coverage90": 0.8995584988962473,
+            "width90": 45.58108584156244,
+            "sample_std": 14.65219320687569,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 67.05888514109162,
+            "energy_score": 22.785979066590453,
+            "variogram": 2.689621933434946,
+            "peak_MAE": 12.872451939366618,
+            "increment_MAE": 5.568980880288889,
+            "peak_hour_accuracy": 0.47516556291390727,
+            "total_variation": 45.05779207612661,
+            "mean_absolute_median_shift": 0.0
+          }
+        },
+        "test": {
+          "raw": {
+            "MAE": 15.478825876599648,
+            "RMSE": 23.26944864677549,
+            "CRPS": 11.178175666640973,
+            "coverage90": 0.8403538331929233,
+            "width90": 50.18799220467846,
+            "sample_std": 15.701135521183105,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 94.94255420231678,
+            "energy_score": 31.646074263715725,
+            "variogram": 3.374251099717213,
+            "peak_MAE": 16.866943184226727,
+            "increment_MAE": 9.269605571679337,
+            "peak_hour_accuracy": 0.4835720303285594,
+            "total_variation": 58.35977576154722,
+            "mean_absolute_median_shift": 4.275616838784805
+          },
+          "centered": {
+            "MAE": 14.9569760749864,
+            "RMSE": 22.925008725627315,
+            "CRPS": 10.952456631677762,
+            "coverage90": 0.8331929233361416,
+            "width90": 49.202685363310344,
+            "sample_std": 15.48378502529925,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 95.38572977082602,
+            "energy_score": 30.9362975738471,
+            "variogram": 3.18490312075118,
+            "peak_MAE": 16.263891406263138,
+            "increment_MAE": 8.239965870277839,
+            "peak_hour_accuracy": 0.5324347093513058,
+            "total_variation": 54.96792044326425,
+            "mean_absolute_median_shift": 0.0
+          },
+          "asymmetric": {
+            "MAE": 14.9569760749864,
+            "RMSE": 22.925008725627315,
+            "CRPS": 10.90121510094873,
+            "coverage90": 0.9024150519516989,
+            "width90": 63.28916542538918,
+            "sample_std": 20.022218858004347,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 88.87714248546462,
+            "energy_score": 30.802664559066685,
+            "variogram": 3.3299210777625796,
+            "peak_MAE": 16.6059261734012,
+            "increment_MAE": 8.239965870277839,
+            "peak_hour_accuracy": 0.5324347093513058,
+            "total_variation": 63.95395335549841,
+            "mean_absolute_median_shift": 0.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 45,
+      "arm": "independent2",
+      "parameters": 79750,
+      "epochs_steps": 11000,
+      "reached_cap": false,
+      "lower_factor": 1.2157422473931,
+      "upper_factor": 1.3602109582869855,
+      "evaluation": {
+        "val": {
+          "raw": {
+            "MAE": 11.28336215729745,
+            "RMSE": 17.37986856410376,
+            "CRPS": 8.228279686352458,
+            "coverage90": 0.8440949227373068,
+            "width90": 36.563064306777044,
+            "sample_std": 11.53238315451991,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 72.20981604110854,
+            "energy_score": 23.066432544735353,
+            "variogram": 2.64081345306731,
+            "peak_MAE": 12.840278895485481,
+            "increment_MAE": 6.435077239346031,
+            "peak_hour_accuracy": 0.43211920529801323,
+            "total_variation": 40.88089699888139,
+            "mean_absolute_median_shift": 3.3560078792792085
+          },
+          "centered": {
+            "MAE": 11.208432871581078,
+            "RMSE": 17.569758688912568,
+            "CRPS": 8.24417220345821,
+            "coverage90": 0.8286423841059603,
+            "width90": 35.30879490219188,
+            "sample_std": 11.2583065008906,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 74.01280653680908,
+            "energy_score": 23.040833585200783,
+            "variogram": 2.492309335497476,
+            "peak_MAE": 12.582138403534692,
+            "increment_MAE": 5.568980880288889,
+            "peak_hour_accuracy": 0.47516556291390727,
+            "total_variation": 37.37980299776502,
+            "mean_absolute_median_shift": 0.0
+          },
+          "asymmetric": {
+            "MAE": 11.208432871581078,
+            "RMSE": 17.569758688912568,
+            "CRPS": 8.154467127385066,
+            "coverage90": 0.8981788079470199,
+            "width90": 45.331632838174585,
+            "sample_std": 14.568514037278677,
+            "TFT_point_MAE": 11.208432871581078,
+            "interval_score90": 67.08837422184214,
+            "energy_score": 22.777532145333144,
+            "variogram": 2.6681801976855164,
+            "peak_MAE": 12.82044481858611,
+            "increment_MAE": 5.568980880288889,
+            "peak_hour_accuracy": 0.47516556291390727,
+            "total_variation": 44.29715350829354,
+            "mean_absolute_median_shift": 0.0
+          }
+        },
+        "test": {
+          "raw": {
+            "MAE": 15.471031491323256,
+            "RMSE": 23.265316150934986,
+            "CRPS": 11.17560464230133,
+            "coverage90": 0.8393709632125808,
+            "width90": 50.10215891549106,
+            "sample_std": 15.670688617876449,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 95.01512167608426,
+            "energy_score": 31.639248802283223,
+            "variogram": 3.36610310983579,
+            "peak_MAE": 16.841523871064286,
+            "increment_MAE": 9.251164683315467,
+            "peak_hour_accuracy": 0.4818871103622578,
+            "total_variation": 58.070275979859716,
+            "mean_absolute_median_shift": 4.2537049801763365
+          },
+          "centered": {
+            "MAE": 14.9569760749864,
+            "RMSE": 22.925008725627315,
+            "CRPS": 10.95239812119153,
+            "coverage90": 0.8316484133670318,
+            "width90": 49.12350312763261,
+            "sample_std": 15.455882322256185,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 95.4547172880711,
+            "energy_score": 30.93767049583011,
+            "variogram": 3.179306753951867,
+            "peak_MAE": 16.253378385993344,
+            "increment_MAE": 8.239965870277839,
+            "peak_hour_accuracy": 0.5324347093513058,
+            "total_variation": 54.701444145327855,
+            "mean_absolute_median_shift": 0.0
+          },
+          "asymmetric": {
+            "MAE": 14.9569760749864,
+            "RMSE": 22.925008725627315,
+            "CRPS": 10.89860426306024,
+            "coverage90": 0.90171300196574,
+            "width90": 63.15981229064742,
+            "sample_std": 19.977449539926347,
+            "TFT_point_MAE": 14.9569760749864,
+            "interval_score90": 88.88444618138422,
+            "energy_score": 30.795779242963327,
+            "variogram": 3.3188073563418476,
+            "peak_MAE": 16.57775561945978,
+            "increment_MAE": 8.239965870277839,
+            "peak_hour_accuracy": 0.5324347093513058,
+            "total_variation": 63.585611892976615,
+            "mean_absolute_median_shift": 0.0
+          }
+        }
+      }
+    }
+  ],
+  "aggregate": {
+    "baseline": {
+      "val": {
+        "raw": {
+          "MAE": {
+            "mean": 11.3442841837343,
+            "std": 0.050548134895663385
+          },
+          "RMSE": {
+            "mean": 17.381422218359756,
+            "std": 0.07578093945555771
+          },
+          "CRPS": {
+            "mean": 8.249413369869872,
+            "std": 0.03389017603286898
+          },
+          "coverage90": {
+            "mean": 0.8609961368653423,
+            "std": 0.0192464002737105
+          },
+          "width90": {
+            "mean": 38.19819974244035,
+            "std": 1.8498557901563562
+          },
+          "sample_std": {
+            "mean": 12.080757420856017,
+            "std": 0.5891294205390509
+          },
+          "TFT_point_MAE": {
+            "mean": 11.208432871581078,
+            "std": 0.0
+          },
+          "interval_score90": {
+            "mean": 71.20643623330473,
+            "std": 0.8915941514422604
+          },
+          "energy_score": {
+            "mean": 23.11742089646063,
+            "std": 0.10751007648241215
+          },
+          "variogram": {
+            "mean": 2.726859779606163,
+            "std": 0.0901137498776077
+          },
+          "peak_MAE": {
+            "mean": 13.051448998467022,
+            "std": 0.0655289559813903
+          },
+          "increment_MAE": {
+            "mean": 6.328390307221192,
+            "std": 0.07854902993976705
+          },
+          "peak_hour_accuracy": {
+            "mean": 0.451158940397351,
+            "std": 0.025949929239533664
+          },
+          "total_variation": {
+            "mean": 44.590026970697046,
+            "std": 4.965557745224701
+          },
+          "mean_absolute_median_shift": {
+            "mean": 3.4667480543469615,
+            "std": 0.2105025907199884
+          }
+        },
+        "centered": {
+          "MAE": {
+            "mean": 11.208432871581078,
+            "std": 0.0
+          },
+          "RMSE": {
+            "mean": 17.569758688912568,
+            "std": 0.0
+          },
+          "CRPS": {
+            "mean": 8.24057084764679,
+            "std": 0.011696989406907042
+          },
+          "coverage90": {
+            "mean": 0.8474061810154525,
+            "std": 0.020814594001816906
+          },
+          "width90": {
+            "mean": 36.91935146806132,
+            "std": 1.77281337183693
+          },
+          "sample_std": {
+            "mean": 11.788938957402916,
+            "std": 0.5588149005039935
+          },
+          "TFT_point_MAE": {
+            "mean": 11.208432871581078,
+            "std": 0.0
+          },
+          "interval_score90": {
+            "mean": 72.91342515809787,
+            "std": 0.6794275816361243
+          },
+          "energy_score": {
+            "mean": 23.045621050336116,
+            "std": 0.03457861018884985
+          },
+          "variogram": {
+            "mean": 2.581568022276063,
+            "std": 0.09289739435433624
+          },
+          "peak_MAE": {
+            "mean": 12.766615296658497,
+            "std": 0.17876060638226474
+          },
+          "increment_MAE": {
+            "mean": 5.568980880288889,
+            "std": 0.0
+          },
+          "peak_hour_accuracy": {
+            "mean": 0.47516556291390727,
+            "std": 0.0
+          },
+          "total_variation": {
+            "mean": 41.28299651588988,
+            "std": 4.985139088150121
+          },
+          "mean_absolute_median_shift": {
+            "mean": 0.0,
+            "std": 0.0
+          }
+        },
+        "asymmetric": {
+          "MAE": {
+            "mean": 11.208432871581078,
+            "std": 0.0
+          },
+          "RMSE": {
+            "mean": 17.569758688912568,
+            "std": 0.0
+          },
+          "CRPS": {
+            "mean": 8.18640258848255,
+            "std": 0.04112847164738808
+          },
+          "coverage90": {
+            "mean": 0.909423289183223,
+            "std": 0.009934732906950731
+          },
+          "width90": {
+            "mean": 47.03685137940164,
+            "std": 1.5837727786823377
+          },
+          "sample_std": {
+            "mean": 15.130459150712996,
+            "std": 0.49309135009581906
+          },
+          "TFT_point_MAE": {
+            "mean": 11.208432871581078,
+            "std": 0.0
+          },
+          "interval_score90": {
+            "mean": 67.05905579440712,
+            "std": 0.5415148799122255
+          },
+          "energy_score": {
+            "mean": 22.892435420183695,
+            "std": 0.1442005758812747
+          },
+          "variogram": {
+            "mean": 2.8091322821414373,
+            "std": 0.15972094303916354
+          },
+          "peak_MAE": {
+            "mean": 13.269891942309698,
+            "std": 0.47735824609426114
+          },
+          "increment_MAE": {
+            "mean": 5.568980880288889,
+            "std": 0.0
+          },
+          "peak_hour_accuracy": {
+            "mean": 0.47516556291390727,
+            "std": 0.0
+          },
+          "total_variation": {
+            "mean": 49.17886332517812,
+            "std": 6.148467544283297
+          },
+          "mean_absolute_median_shift": {
+            "mean": 0.0,
+            "std": 0.0
+          }
+        }
+      },
+      "test": {
+        "raw": {
+          "MAE": {
+            "mean": 15.459664534096369,
+            "std": 0.08775247401753425
+          },
+          "RMSE": {
+            "mean": 23.181632779634352,
+            "std": 0.11016281042988985
+          },
+          "CRPS": {
+            "mean": 11.179842040916977,
+            "std": 0.0644132791734822
+          },
+          "coverage90": {
+            "mean": 0.8484625105307497,
+            "std": 0.01029527041936837
+          },
+          "width90": {
+            "mean": 51.26983738711495,
+            "std": 1.3689760954827708
+          },
+          "sample_std": {
+            "mean": 16.05409992458275,
+            "std": 0.43840755900363276
+          },
+          "TFT_point_MAE": {
+            "mean": 14.9569760749864,
+            "std": 0.0
+          },
+          "interval_score90": {
+            "mean": 94.86825169062756,
+            "std": 0.4676144751173956
+          },
+          "energy_score": {
+            "mean": 31.63444247912598,
+            "std": 0.16821434639472352
+          },
+          "variogram": {
+            "mean": 3.403068462578529,
+            "std": 0.05044839969829687
+          },
+          "peak_MAE": {
+            "mean": 17.014475569769225,
+            "std": 0.10644770348174053
+          },
+          "increment_MAE": {
+            "mean": 9.168752415720515,
+            "std": 0.063751192793102
+          },
+          "peak_hour_accuracy": {
+            "mean": 0.49957877000842454,
+            "std": 0.008282999833615603
+          },
+          "total_variation": {
+            "mean": 60.12908818722347,
+            "std": 4.094278445864451
+          },
+          "mean_absolute_median_shift": {
+            "mean": 4.224475841525036,
+            "std": 0.2346996684627566
+          }
+        },
+        "centered": {
+          "MAE": {
+            "mean": 14.9569760749864,
+            "std": 0.0
+          },
+          "RMSE": {
+            "mean": 22.925008725627315,
+            "std": 0.0
+          },
+          "CRPS": {
+            "mean": 10.96457448071741,
+            "std": 0.02105176892177982
+          },
+          "coverage90": {
+            "mean": 0.8426705981465881,
+            "std": 0.010720619747463227
+          },
+          "width90": {
+            "mean": 50.245444244721675,
+            "std": 1.3060778113591582
+          },
+          "sample_std": {
+            "mean": 15.821039581953611,
+            "std": 0.41456354948122365
+          },
+          "TFT_point_MAE": {
+            "mean": 14.9569760749864,
+            "std": 0.0
+          },
+          "interval_score90": {
+            "mean": 95.4076516752207,
+            "std": 0.4180420890324574
+          },
+          "energy_score": {
+            "mean": 30.96689597177612,
+            "std": 0.050226262597610705
+          },
+          "variogram": {
+            "mean": 3.2288827974622207,
+            "std": 0.05377547920566206
+          },
+          "peak_MAE": {
+            "mean": 16.39545404039584,
+            "std": 0.14415521150018093
+          },
+          "increment_MAE": {
+            "mean": 8.239965870277839,
+            "std": 0.0
+          },
+          "peak_hour_accuracy": {
+            "mean": 0.5324347093513058,
+            "std": 0.0
+          },
+          "total_variation": {
+            "mean": 57.09589931970317,
+            "std": 3.6885224074284775
+          },
+          "mean_absolute_median_shift": {
+            "mean": 0.0,
+            "std": 0.0
+          }
+        },
+        "asymmetric": {
+          "MAE": {
+            "mean": 14.9569760749864,
+            "std": 0.0
+          },
+          "RMSE": {
+            "mean": 22.925008725627315,
+            "std": 0.0
+          },
+          "CRPS": {
+            "mean": 10.934412117684797,
+            "std": 0.043205557180988695
+          },
+          "coverage90": {
+            "mean": 0.9070836843583263,
+            "std": 0.004853631941462176
+          },
+          "width90": {
+            "mean": 64.16190490223414,
+            "std": 0.7863190006309903
+          },
+          "sample_std": {
+            "mean": 20.301479396915195,
+            "std": 0.2450614415820162
+          },
+          "TFT_point_MAE": {
+            "mean": 14.9569760749864,
+            "std": 0.0
+          },
+          "interval_score90": {
+            "mean": 89.36130603855449,
+            "std": 0.6612027840932034
+          },
+          "energy_score": {
+            "mean": 30.89328593838965,
+            "std": 0.12323226814270588
+          },
+          "variogram": {
+            "mean": 3.39760314020712,
+            "std": 0.0979916175276654
+          },
+          "peak_MAE": {
+            "mean": 16.885816725611637,
+            "std": 0.3728813410490897
+          },
+          "increment_MAE": {
+            "mean": 8.239965870277839,
+            "std": 0.0
+          },
+          "peak_hour_accuracy": {
+            "mean": 0.5324347093513058,
+            "std": 0.0
+          },
+          "total_variation": {
+            "mean": 66.42383380728337,
+            "std": 4.420410810484051
+          },
+          "mean_absolute_median_shift": {
+            "mean": 0.0,
+            "std": 0.0
+          }
+        }
+      }
+    },
+    "single_residual": {
+      "val": {
+        "raw": {
+          "MAE": {
+            "mean": 11.376154363286942,
+            "std": 0.06821339495844249
+          },
+          "RMSE": {
+            "mean": 17.56555970523932,
+            "std": 0.117108125619766
+          },
+          "CRPS": {
+            "mean": 8.26392807647476,
+            "std": 0.03955679642484032
+          },
+          "coverage90": {
+            "mean": 0.8567880794701986,
+            "std": 0.00192498616045406
+          },
+          "width90": {
+            "mean": 37.57309853604298,
+            "std": 0.35540098622947836
+          },
+          "sample_std": {
+            "mean": 11.912612043152778,
+            "std": 0.11321442198703252
+          },
+          "TFT_point_MAE": {
+            "mean": 11.208432871581078,
+            "std": 0.0
+          },
+          "interval_score90": {
+            "mean": 71.13635481924936,
+            "std": 1.1116780924815204
+          },
+          "energy_score": {
+            "mean": 23.164381833250324,
+            "std": 0.1047288862457301
+          },
+          "variogram": {
+            "mean": 2.6396360360665847,
+            "std": 0.03280526321903659
+          },
+          "peak_MAE": {
+            "mean": 12.793247072507214,
+            "std": 0.1333795576164919
+          },
+          "increment_MAE": {
+            "mean": 6.375658641035194,
+            "std": 0.11460187345564103
+          },
+          "peak_hour_accuracy": {
+            "mean": 0.43998344370860926,
+            "std": 0.028464465464686207
+          },
+          "total_variation": {
+            "mean": 41.98770604104414,
+            "std": 1.2354853659505813
+          },
+          "mean_absolute_median_shift": {
+            "mean": 3.6995703103000226,
+            "std": 0.24015706858167624
+          }
+        },
+        "centered": {
+          "MAE": {
+            "mean": 11.208432871581078,
+            "std": 0.0
+          },
+          "RMSE": {
+            "mean": 17.569758688912568,
+            "std": 0.0
+          },
+          "CRPS": {
+            "mean": 8.217752108072531,
+            "std": 0.009927446292959241
+          },
+          "coverage90": {
+            "mean": 0.8378863134657837,
+            "std": 0.006745922203204179
+          },
+          "width90": {
+            "mean": 36.485109628567145,
+            "std": 0.27526848293981726
+          },
+          "sample_std": {
+            "mean": 11.66974369172021,
+            "std": 0.09348110422122283
+          },
+          "TFT_point_MAE": {
+            "mean": 11.208432871581078,
+            "std": 0.0
+          },
+          "interval_score90": {
+            "mean": 72.59687781337666,
+            "std": 0.7325730969575777
+          },
+          "energy_score": {
+            "mean": 22.965854235038694,
+            "std": 0.029565107095685404
+          },
+          "variogram": {
+            "mean": 2.526662634268463,
+            "std": 0.018324286362596014
+          },
+          "peak_MAE": {
+            "mean": 12.603768234159674,
+            "std": 0.03698897366090613
+          },
+          "increment_MAE": {
+            "mean": 5.568980880288889,
+            "std": 0.0
+          },
+          "peak_hour_accuracy": {
+            "mean": 0.47516556291390727,
+            "std": 0.0
+          },
+          "total_variation": {
+            "mean": 38.89304141410711,
+            "std": 1.0913818600269813
+          },
+          "mean_absolute_median_shift": {
+            "mean": 0.0,
+            "std": 0.0
+          }
+        },
+        "asymmetric": {
+          "MAE": {
+            "mean": 11.208432871581078,
+            "std": 0.0
+          },
+          "RMSE": {
+            "mean": 17.569758688912568,
+            "std": 0.0
+          },
+          "CRPS": {
+            "mean": 8.15795506817667,
+            "std": 0.01573079298502474
+          },
+          "coverage90": {
+            "mean": 0.903076710816777,
+            "std": 0.007242610947912346
+          },
+          "width90": {
+            "mean": 46.8528174043862,
+            "std": 0.9046352615564971
+          },
+          "sample_std": {
+            "mean": 15.102142882287799,
+            "std": 0.2995040580606183
+          },
+          "TFT_point_MAE": {
+            "mean": 11.208432871581078,
+            "std": 0.0
+          },
+          "interval_score90": {
+            "mean": 66.73285507132482,
+            "std": 0.4753685579891339
+          },
+          "energy_score": {
+            "mean": 22.78395790388109,
+            "std": 0.04989129920230029
+          },
+          "variogram": {
+            "mean": 2.7275928366677666,
+            "std": 0.047307764563971545
+          },
+          "peak_MAE": {
+            "mean": 12.96626486634901,
+            "std": 0.11703493442381394
+          },
+          "increment_MAE": {
+            "mean": 5.568980880288889,
+            "std": 0.0
+          },
+          "peak_hour_accuracy": {
+            "mean": 0.47516556291390727,
+            "std": 0.0
+          },
+          "total_variation": {
+            "mean": 46.34337346677236,
+            "std": 1.7591794320331282
+          },
+          "mean_absolute_median_shift": {
+            "mean": 0.0,
+            "std": 0.0
+          }
+        }
+      },
+      "test": {
+        "raw": {
+          "MAE": {
+            "mean": 15.465481300763754,
+            "std": 0.09090788910064923
+          },
+          "RMSE": {
+            "mean": 23.274395730055573,
+            "std": 0.14134327357873328
+          },
+          "CRPS": {
+            "mean": 11.162379795045787,
+            "std": 0.05701363664543993
+          },
+          "coverage90": {
+            "mean": 0.847655153046897,
+            "std": 0.002888944933447712
+          },
+          "width90": {
+            "mean": 51.13340741328662,
+            "std": 0.27814794343402316
+          },
+          "sample_std": {
+            "mean": 16.021111917324326,
+            "std": 0.08538568750392382
+          },
+          "TFT_point_MAE": {
+            "mean": 14.9569760749864,
+            "std": 0.0
+          },
+          "interval_score90": {
+            "mean": 94.21658378189719,
+            "std": 0.5119270790554601
+          },
+          "energy_score": {
+            "mean": 31.55699782607463,
+            "std": 0.1695073175978344
+          },
+          "variogram": {
+            "mean": 3.350566044070402,
+            "std": 0.03978866578092623
+          },
+          "peak_MAE": {
+            "mean": 16.762213237966524,
+            "std": 0.1993552936609149
+          },
+          "increment_MAE": {
+            "mean": 9.153786026176125,
+            "std": 0.1811157840508343
+          },
+          "peak_hour_accuracy": {
+            "mean": 0.5143218197135635,
+            "std": 0.008211284199502077
+          },
+          "total_variation": {
+            "mean": 57.512176290839264,
+            "std": 1.7233182895038535
+          },
+          "mean_absolute_median_shift": {
+            "mean": 4.5598322591813405,
+            "std": 0.1785322755214018
+          }
+        },
+        "centered": {
+          "MAE": {
+            "mean": 14.9569760749864,
+            "std": 0.0
+          },
+          "RMSE": {
+            "mean": 22.925008725627315,
+            "std": 0.0
+          },
+          "CRPS": {
+            "mean": 10.941614819068237,
+            "std": 0.009227075960133922
+          },
+          "coverage90": {
+            "mean": 0.83852850322943,
+            "std": 0.004997228424614459
+          },
+          "width90": {
+            "mean": 50.182616817192184,
+            "std": 0.30591489125997506
+          },
+          "sample_std": {
+            "mean": 15.80990873432134,
+            "std": 0.09071036741774043
+          },
+          "TFT_point_MAE": {
+            "mean": 14.9569760749864,
+            "std": 0.0
+          },
+          "interval_score90": {
+            "mean": 94.65935732892433,
+            "std": 0.34385503334935025
+          },
+          "energy_score": {
+            "mean": 30.89977135811403,
+            "std": 0.019372982679806663
+          },
+          "variogram": {
+            "mean": 3.195332577797761,
+            "std": 0.01070552906138772
+          },
+          "peak_MAE": {
+            "mean": 16.295166471809083,
+            "std": 0.02248391265445564
+          },
+          "increment_MAE": {
+            "mean": 8.239965870277839,
+            "std": 0.0
+          },
+          "peak_hour_accuracy": {
+            "mean": 0.5324347093513058,
+            "std": 0.0
+          },
+          "total_variation": {
+            "mean": 54.79234115291915,
+            "std": 0.9494297301081625
+          },
+          "mean_absolute_median_shift": {
+            "mean": 0.0,
+            "std": 0.0
+          }
+        },
+        "asymmetric": {
+          "MAE": {
+            "mean": 14.9569760749864,
+            "std": 0.0
+          },
+          "RMSE": {
+            "mean": 22.925008725627315,
+            "std": 0.0
+          },
+          "CRPS": {
+            "mean": 10.913248030523286,
+            "std": 0.016971310791965465
+          },
+          "coverage90": {
+            "mean": 0.9043456894130861,
+            "std": 0.004138920593544311
+          },
+          "width90": {
+            "mean": 64.52031187439042,
+            "std": 0.6225379407401488
+          },
+          "sample_std": {
+            "mean": 20.4315187093944,
+            "std": 0.192387247000989
+          },
+          "TFT_point_MAE": {
+            "mean": 14.9569760749864,
+            "std": 0.0
+          },
+          "interval_score90": {
+            "mean": 88.89010883555008,
+            "std": 0.30896873429961913
+          },
+          "energy_score": {
+            "mean": 30.821914280009572,
+            "std": 0.04043248822617769
+          },
+          "variogram": {
+            "mean": 3.3400129363392024,
+            "std": 0.029908415623137556
+          },
+          "peak_MAE": {
+            "mean": 16.649414678892068,
+            "std": 0.09887923770921765
+          },
+          "increment_MAE": {
+            "mean": 8.239965870277839,
+            "std": 0.0
+          },
+          "peak_hour_accuracy": {
+            "mean": 0.5324347093513058,
+            "std": 0.0
+          },
+          "total_variation": {
+            "mean": 63.60936455141251,
+            "std": 1.4726251940958794
+          },
+          "mean_absolute_median_shift": {
+            "mean": 0.0,
+            "std": 0.0
+          }
+        }
+      }
+    },
+    "shared_loop2": {
+      "val": {
+        "raw": {
+          "MAE": {
+            "mean": 11.36818504340075,
+            "std": 0.09670905910799404
+          },
+          "RMSE": {
+            "mean": 17.457043065912103,
+            "std": 0.11713525643957169
+          },
+          "CRPS": {
+            "mean": 8.261325746976453,
+            "std": 0.06358577716146185
+          },
+          "coverage90": {
+            "mean": 0.8530629139072847,
+            "std": 0.013460769099719537
+          },
+          "width90": {
+            "mean": 37.39394608857089,
+            "std": 1.4595920310036918
+          },
+          "sample_std": {
+            "mean": 11.831593680044854,
+            "std": 0.4749220662576351
+          },
+          "TFT_point_MAE": {
+            "mean": 11.208432871581078,
+            "std": 0.0
+          },
+          "interval_score90": {
+            "mean": 71.43538871598298,
+            "std": 0.8648676160976131
+          },
+          "energy_score": {
+            "mean": 23.14443314588438,
+            "std": 0.16117675296942346
+          },
+          "variogram": {
+            "mean": 2.634910058434189,
+            "std": 0.09590510488228075
+          },
+          "peak_MAE": {
+            "mean": 12.726456777544211,
+            "std": 0.13583429128174698
+          },
+          "increment_MAE": {
+            "mean": 6.3401561308380785,
+            "std": 0.09740048166570259
+          },
+          "peak_hour_accuracy": {
+            "mean": 0.4375,
+            "std": 0.012417218543046369
+          },
+          "total_variation": {
+            "mean": 42.065622263834385,
+            "std": 4.08617445786609
+          },
+          "mean_absolute_median_shift": {
+            "mean": 3.6376857203523945,
+            "std": 0.2592466719233966
+          }
+        },
+        "centered": {
+          "MAE": {
+            "mean": 11.208432871581078,
+            "std": 0.0
+          },
+          "RMSE": {
+            "mean": 17.569758688912568,
+            "std": 0.0
+          },
+          "CRPS": {
+            "mean": 8.233341610922732,
+            "std": 0.010503673601726762
+          },
+          "coverage90": {
+            "mean": 0.8366445916114791,
+            "std": 0.017580821661153715
+          },
+          "width90": {
+            "mean": 36.26770107973404,
+            "std": 1.450725955918739
+          },
+          "sample_std": {
+            "mean": 11.579762449006896,
+            "std": 0.4644558354634607
+          },
+          "TFT_point_MAE": {
+            "mean": 11.208432871581078,
+            "std": 0.0
+          },
+          "interval_score90": {
+            "mean": 73.18937234661746,
+            "std": 0.5992069400202131
+          },
+          "energy_score": {
+            "mean": 23.012618696534417,
+            "std": 0.032043712052048624
+          },
+          "variogram": {
+            "mean": 2.5216222705292726,
+            "std": 0.08702686636807044
+          },
+          "peak_MAE": {
+            "mean": 12.617218462466601,
+            "std": 0.18408217833091517
+          },
+          "increment_MAE": {
+            "mean": 5.568980880288889,
+            "std": 0.0
+          },
+          "peak_hour_accuracy": {
+            "mean": 0.47516556291390727,
+            "std": 0.0
+          },
+          "total_variation": {
+            "mean": 38.842790881115306,
+            "std": 4.22793610861065
+          },
+          "mean_absolute_median_shift": {
+            "mean": 0.0,
+            "std": 0.0
+          }
+        },
+        "asymmetric": {
+          "MAE": {
+            "mean": 11.208432871581078,
+            "std": 0.0
+          },
+          "RMSE": {
+            "mean": 17.569758688912568,
+            "std": 0.0
+          },
+          "CRPS": {
+            "mean": 8.166118480229734,
+            "std": 0.046055256180380214
+          },
+          "coverage90": {
+            "mean": 0.8997654525386314,
+            "std": 0.013285929550060844
+          },
+          "width90": {
+            "mean": 45.960584672680774,
+            "std": 1.9592724669307953
+          },
+          "sample_std": {
+            "mean": 14.782641027988415,
+            "std": 0.6259976577594656
+          },
+          "TFT_point_MAE": {
+            "mean": 11.208432871581078,
+            "std": 0.0
+          },
+          "interval_score90": {
+            "mean": 67.12633026119693,
+            "std": 0.37644525392079436
+          },
+          "energy_score": {
+            "mean": 22.813863517471454,
+            "std": 0.14764499944782802
+          },
+          "variogram": {
+            "mean": 2.709042915358082,
+            "std": 0.15941693411378885
+          },
+          "peak_MAE": {
+            "mean": 12.949005604193182,
+            "std": 0.48537046269853024
+          },
+          "increment_MAE": {
+            "mean": 5.568980880288889,
+            "std": 0.0
+          },
+          "peak_hour_accuracy": {
+            "mean": 0.47516556291390727,
+            "std": 0.0
+          },
+          "total_variation": {
+            "mean": 45.83459041810967,
+            "std": 5.755854355578608
+          },
+          "mean_absolute_median_shift": {
+            "mean": 0.0,
+            "std": 0.0
+          }
+        }
+      },
+      "test": {
+        "raw": {
+          "MAE": {
+            "mean": 15.511473393882135,
+            "std": 0.057485355566312846
+          },
+          "RMSE": {
+            "mean": 23.262598633448754,
+            "std": 0.06496567290919995
+          },
+          "CRPS": {
+            "mean": 11.189306518872355,
+            "std": 0.05002746462821687
+          },
+          "coverage90": {
+            "mean": 0.8461106430777872,
+            "std": 0.006317929815201921
+          },
+          "width90": {
+            "mean": 51.32055802781807,
+            "std": 0.8955906587629022
+          },
+          "sample_std": {
+            "mean": 16.065236720071617,
+            "std": 0.2939607754911177
+          },
+          "TFT_point_MAE": {
+            "mean": 14.9569760749864,
+            "std": 0.0
+          },
+          "interval_score90": {
+            "mean": 94.32236742303802,
+            "std": 0.7741432742673833
+          },
+          "energy_score": {
+            "mean": 31.636462995620676,
+            "std": 0.09203227779340106
+          },
+          "variogram": {
+            "mean": 3.36083190715712,
+            "std": 0.048837623897788215
+          },
+          "peak_MAE": {
+            "mean": 16.836704388926183,
+            "std": 0.2110879114336595
+          },
+          "increment_MAE": {
+            "mean": 9.229188249647468,
+            "std": 0.15588999936600786
+          },
+          "peak_hour_accuracy": {
+            "mean": 0.49957877000842454,
+            "std": 0.010984334296887336
+          },
+          "total_variation": {
+            "mean": 58.69054327249148,
+            "std": 3.0992353540773387
+          },
+          "mean_absolute_median_shift": {
+            "mean": 4.53065585310612,
+            "std": 0.2070971226052787
+          }
+        },
+        "centered": {
+          "MAE": {
+            "mean": 14.9569760749864,
+            "std": 0.0
+          },
+          "RMSE": {
+            "mean": 22.925008725627315,
+            "std": 0.0
+          },
+          "CRPS": {
+            "mean": 10.944010157526009,
+            "std": 0.024038120772948392
+          },
+          "coverage90": {
+            "mean": 0.8390550407188991,
+            "std": 0.006472454142192494
+          },
+          "width90": {
+            "mean": 50.32973400578074,
+            "std": 0.8974844950737231
+          },
+          "sample_std": {
+            "mean": 15.845434020127287,
+            "std": 0.28930489041360585
+          },
+          "TFT_point_MAE": {
+            "mean": 14.9569760749864,
+            "std": 0.0
+          },
+          "interval_score90": {
+            "mean": 94.74905488738182,
+            "std": 0.6822696185002483
+          },
+          "energy_score": {
+            "mean": 30.913521753705602,
+            "std": 0.06177151291100463
+          },
+          "variogram": {
+            "mean": 3.19747362942403,
+            "std": 0.047741824247763735
+          },
+          "peak_MAE": {
+            "mean": 16.31845711157936,
+            "std": 0.14017479052732096
+          },
+          "increment_MAE": {
+            "mean": 8.239965870277839,
+            "std": 0.0
+          },
+          "peak_hour_accuracy": {
+            "mean": 0.5324347093513058,
+            "std": 0.0
+          },
+          "total_variation": {
+            "mean": 55.647629608839736,
+            "std": 2.994211606954309
+          },
+          "mean_absolute_median_shift": {
+            "mean": 0.0,
+            "std": 0.0
+          }
+        },
+        "asymmetric": {
+          "MAE": {
+            "mean": 14.9569760749864,
+            "std": 0.0
+          },
+          "RMSE": {
+            "mean": 22.925008725627315,
+            "std": 0.0
+          },
+          "CRPS": {
+            "mean": 10.911754457494652,
+            "std": 0.042722663901566385
+          },
+          "coverage90": {
+            "mean": 0.9038893569222128,
+            "std": 0.00604198210895606
+          },
+          "width90": {
+            "mean": 63.83194144951306,
+            "std": 1.1219281944956625
+          },
+          "sample_std": {
+            "mean": 20.19550864926837,
+            "std": 0.3559418010695971
+          },
+          "TFT_point_MAE": {
+            "mean": 14.9569760749864,
+            "std": 0.0
+          },
+          "interval_score90": {
+            "mean": 89.00003434340242,
+            "std": 0.5058592280749709
+          },
+          "energy_score": {
+            "mean": 30.830434599305732,
+            "std": 0.12523674518400887
+          },
+          "variogram": {
+            "mean": 3.341675935584544,
+            "std": 0.09769353926124692
+          },
+          "peak_MAE": {
+            "mean": 16.69691950154595,
+            "std": 0.3518076159332191
+          },
+          "increment_MAE": {
+            "mean": 8.239965870277839,
+            "std": 0.0
+          },
+          "peak_hour_accuracy": {
+            "mean": 0.5324347093513058,
+            "std": 0.0
+          },
+          "total_variation": {
+            "mean": 64.29252411486746,
+            "std": 4.274243530008627
+          },
+          "mean_absolute_median_shift": {
+            "mean": 0.0,
+            "std": 0.0
+          }
+        }
+      }
+    },
+    "independent2": {
+      "val": {
+        "raw": {
+          "MAE": {
+            "mean": 11.359408878530097,
+            "std": 0.09990557090472814
+          },
+          "RMSE": {
+            "mean": 17.456663837147815,
+            "std": 0.12034370961978669
+          },
+          "CRPS": {
+            "mean": 8.257897686079415,
+            "std": 0.06477184302017322
+          },
+          "coverage90": {
+            "mean": 0.8504415011037527,
+            "std": 0.013499367041175363
+          },
+          "width90": {
+            "mean": 37.20874180620079,
+            "std": 1.4092908223624108
+          },
+          "sample_std": {
+            "mean": 11.770722824496907,
+            "std": 0.4568647142160338
+          },
+          "TFT_point_MAE": {
+            "mean": 11.208432871581078,
+            "std": 0.0
+          },
+          "interval_score90": {
+            "mean": 71.54750183323362,
+            "std": 0.907890227956739
+          },
+          "energy_score": {
+            "mean": 23.136217236951794,
+            "std": 0.1620996103104864
+          },
+          "variogram": {
+            "mean": 2.619114837010239,
+            "std": 0.08933458830268978
+          },
+          "peak_MAE": {
+            "mean": 12.693351282189225,
+            "std": 0.12498352937226402
+          },
+          "increment_MAE": {
+            "mean": 6.320560899159766,
+            "std": 0.10484735413615091
+          },
+          "peak_hour_accuracy": {
+            "mean": 0.43956953642384106,
+            "std": 0.015851442181396336
+          },
+          "total_variation": {
+            "mean": 41.514832905751426,
+            "std": 3.9145982488420747
+          },
+          "mean_absolute_median_shift": {
+            "mean": 3.6169622472608687,
+            "std": 0.24387730623644366
+          }
+        },
+        "centered": {
+          "MAE": {
+            "mean": 11.208432871581078,
+            "std": 0.0
+          },
+          "RMSE": {
+            "mean": 17.569758688912568,
+            "std": 0.0
+          },
+          "CRPS": {
+            "mean": 8.233692529404205,
+            "std": 0.010562171623395024
+          },
+          "coverage90": {
+            "mean": 0.835885761589404,
+            "std": 0.017335676318480712
+          },
+          "width90": {
+            "mean": 36.10369838187019,
+            "std": 1.40217216862862
+          },
+          "sample_std": {
+            "mean": 11.524898361394342,
+            "std": 0.4469418859071502
+          },
+          "TFT_point_MAE": {
+            "mean": 11.208432871581078,
+            "std": 0.0
+          },
+          "interval_score90": {
+            "mean": 73.30293047660017,
+            "std": 0.6306012580714634
+          },
+          "energy_score": {
+            "mean": 23.015050192433304,
+            "std": 0.0295959508307092
+          },
+          "variogram": {
+            "mean": 2.5099051043215446,
+            "std": 0.08041487436212405
+          },
+          "peak_MAE": {
+            "mean": 12.59288703422648,
+            "std": 0.1614045547449828
+          },
+          "increment_MAE": {
+            "mean": 5.568980880288889,
+            "std": 0.0
+          },
+          "peak_hour_accuracy": {
+            "mean": 0.47516556291390727,
+            "std": 0.0
+          },
+          "total_variation": {
+            "mean": 38.32319299095256,
+            "std": 4.071065508205874
+          },
+          "mean_absolute_median_shift": {
+            "mean": 0.0,
+            "std": 0.0
+          }
+        },
+        "asymmetric": {
+          "MAE": {
+            "mean": 11.208432871581078,
+            "std": 0.0
+          },
+          "RMSE": {
+            "mean": 17.569758688912568,
+            "std": 0.0
+          },
+          "CRPS": {
+            "mean": 8.162352911008307,
+            "std": 0.042874614432212126
+          },
+          "coverage90": {
+            "mean": 0.8984547461368653,
+            "std": 0.012854100109108292
+          },
+          "width90": {
+            "mean": 45.6912622883049,
+            "std": 1.8576900945484516
+          },
+          "sample_std": {
+            "mean": 14.692493560522182,
+            "std": 0.5903082230501748
+          },
+          "TFT_point_MAE": {
+            "mean": 11.208432871581078,
+            "std": 0.0
+          },
+          "interval_score90": {
+            "mean": 67.15729971226693,
+            "std": 0.347250193590815
+          },
+          "energy_score": {
+            "mean": 22.802548553552235,
+            "std": 0.13531589956477205
+          },
+          "variogram": {
+            "mean": 2.6863560405029023,
+            "std": 0.1493789999551677
+          },
+          "peak_MAE": {
+            "mean": 12.88324482293887,
+            "std": 0.44352292834802304
+          },
+          "increment_MAE": {
+            "mean": 5.568980880288889,
+            "std": 0.0
+          },
+          "peak_hour_accuracy": {
+            "mean": 0.47516556291390727,
+            "std": 0.0
+          },
+          "total_variation": {
+            "mean": 45.10333998349504,
+            "std": 5.5267332303788805
+          },
+          "mean_absolute_median_shift": {
+            "mean": 0.0,
+            "std": 0.0
+          }
+        }
+      },
+      "test": {
+        "raw": {
+          "MAE": {
+            "mean": 15.503433709765915,
+            "std": 0.054561552580443484
+          },
+          "RMSE": {
+            "mean": 23.259646960518673,
+            "std": 0.06566358751949687
+          },
+          "CRPS": {
+            "mean": 11.184977086215675,
+            "std": 0.0491586085494164
+          },
+          "coverage90": {
+            "mean": 0.8453734905925301,
+            "std": 0.00616672757868796
+          },
+          "width90": {
+            "mean": 51.251577867306004,
+            "std": 0.881745953981749
+          },
+          "sample_std": {
+            "mean": 16.041119289347467,
+            "std": 0.2886345132918241
+          },
+          "TFT_point_MAE": {
+            "mean": 14.9569760749864,
+            "std": 0.0
+          },
+          "interval_score90": {
+            "mean": 94.34841267859726,
+            "std": 0.818171364554715
+          },
+          "energy_score": {
+            "mean": 31.624927144324346,
+            "std": 0.08975096236549542
+          },
+          "variogram": {
+            "mean": 3.3518165077928153,
+            "std": 0.04565878352130235
+          },
+          "peak_MAE": {
+            "mean": 16.816844158244916,
+            "std": 0.19602097671631014
+          },
+          "increment_MAE": {
+            "mean": 9.209278181207813,
+            "std": 0.15601543247947244
+          },
+          "peak_hour_accuracy": {
+            "mean": 0.502106149957877,
+            "std": 0.01375731391622114
+          },
+          "total_variation": {
+            "mean": 58.36533347552913,
+            "std": 2.9563430493908607
+          },
+          "mean_absolute_median_shift": {
+            "mean": 4.510524854426997,
+            "std": 0.20484289996463886
+          }
+        },
+        "centered": {
+          "MAE": {
+            "mean": 14.9569760749864,
+            "std": 0.0
+          },
+          "RMSE": {
+            "mean": 22.925008725627315,
+            "std": 0.0
+          },
+          "CRPS": {
+            "mean": 10.943025817043312,
+            "std": 0.02364735811781901
+          },
+          "coverage90": {
+            "mean": 0.8378615557427689,
+            "std": 0.0068942833763811886
+          },
+          "width90": {
+            "mean": 50.2748118800763,
+            "std": 0.8867523814365327
+          },
+          "sample_std": {
+            "mean": 15.825610685549108,
+            "std": 0.28502682496584386
+          },
+          "TFT_point_MAE": {
+            "mean": 14.9569760749864,
+            "std": 0.0
+          },
+          "interval_score90": {
+            "mean": 94.76728612128416,
+            "std": 0.7118681596459753
+          },
+          "energy_score": {
+            "mean": 30.91337420150875,
+            "std": 0.05884944755802151
+          },
+          "variogram": {
+            "mean": 3.1918778203090055,
+            "std": 0.0439156540111031
+          },
+          "peak_MAE": {
+            "mean": 16.30629564184898,
+            "std": 0.12536534987082917
+          },
+          "increment_MAE": {
+            "mean": 8.239965870277839,
+            "std": 0.0
+          },
+          "peak_hour_accuracy": {
+            "mean": 0.5324347093513058,
+            "std": 0.0
+          },
+          "total_variation": {
+            "mean": 55.368469224737524,
+            "std": 2.850750901640222
+          },
+          "mean_absolute_median_shift": {
+            "mean": 0.0,
+            "std": 0.0
+          }
+        },
+        "asymmetric": {
+          "MAE": {
+            "mean": 14.9569760749864,
+            "std": 0.0
+          },
+          "RMSE": {
+            "mean": 22.925008725627315,
+            "std": 0.0
+          },
+          "CRPS": {
+            "mean": 10.908398614573015,
+            "std": 0.040507241792372146
+          },
+          "coverage90": {
+            "mean": 0.9033628194327437,
+            "std": 0.0056448486177267726
+          },
+          "width90": {
+            "mean": 63.67535976349298,
+            "std": 1.0315952156993773
+          },
+          "sample_std": {
+            "mean": 20.14220165082842,
+            "std": 0.32548833675155825
+          },
+          "TFT_point_MAE": {
+            "mean": 14.9569760749864,
+            "std": 0.0
+          },
+          "interval_score90": {
+            "mean": 89.00179089073242,
+            "std": 0.48568381531859284
+          },
+          "energy_score": {
+            "mean": 30.82199911389001,
+            "std": 0.11627637474631389
+          },
+          "variogram": {
+            "mean": 3.3301052581486363,
+            "std": 0.09046649691338986
+          },
+          "peak_MAE": {
+            "mean": 16.659251233990425,
+            "std": 0.322706652661681
+          },
+          "increment_MAE": {
+            "mean": 8.239965870277839,
+            "std": 0.0
+          },
+          "peak_hour_accuracy": {
+            "mean": 0.5324347093513058,
+            "std": 0.0
+          },
+          "total_variation": {
+            "mean": 63.866742351085236,
+            "std": 4.055880668303207
+          },
+          "mean_absolute_median_shift": {
+            "mean": 0.0,
+            "std": 0.0
+          }
+        }
+      }
+    }
+  }
+}
